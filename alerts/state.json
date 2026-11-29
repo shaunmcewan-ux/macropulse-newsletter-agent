@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-11-29T15:04:26Z",
+  "lastRunISO": "2026-11-29T20:05:08Z",
   "priceAlerts": {
     "btc": { "pct": 3.7, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 59170 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
@@ -17,12 +17,6 @@
     "us-durables-oct-0.2pct-nov25-2026": "2026-11-26T15:05:22Z"
   },
   "news": {
-    "btc-below-60k-crash-9pct-2b-liq-extreme-fear-nov21": "2026-11-21T07:04:34Z",
-    "btc-wipes-trump-gains-lowest-sep2024-nov21": "2026-11-21T07:04:34Z",
-    "btc-whale-9000btc-exchange-inflow-nov21": "2026-11-21T07:04:34Z",
-    "btc-below-55k-intraday-low-25b-liq-nov21": "2026-11-21T15:04:50Z",
-    "crypto-2t-weekend-crash-fear-panic-nov21": "2026-11-21T15:04:50Z",
-    "btc-9pct-rebound-55k-low-60k-nov21": "2026-11-21T20:04:46Z",
     "btc-direction-reversal-up57pct-59k-nov22": "2026-11-22T07:05:25Z",
     "saylor-dots-btc-buy-signal-nov23": "2026-11-23T07:05:42Z",
     "nvidia-huang-ceo-reinstatement-sp500-surge-nov23": "2026-11-23T15:06:12Z",
@@ -42,6 +36,8 @@
     "btc-etf-578b-nov-monthly-outflows-record-nov28-2026": "2026-11-28T15:04:45Z",
     "fed-dec9-fomc-blackout-starts-nov28-2026": "2026-11-28T20:04:57Z",
     "btc-etf-389m-fresh-daily-outflow-nov28-eve-2026": "2026-11-28T20:04:57Z",
-    "btc-nov-20pct-monthly-loss-worst-jun2026": "2026-11-28T20:04:57Z"
+    "btc-nov-20pct-monthly-loss-worst-jun2026": "2026-11-28T20:04:57Z",
+    "wlfi-ath-low-justin-sun-fraud-trump-memecoin-atl-nov29-2026": "2026-11-29T20:05:08Z",
+    "btc-mining-cost-above-price-miner-capitulation-nov29-2026": "2026-11-29T20:05:08Z"
   }
 }
