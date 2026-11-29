@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:50:07.735Z",
+  "generatedAt": "2026-11-29T00:48:55.607Z",
   "dial": {
     "state": "BTC Accumulation",
     "summary": "BTC slipped back to ~$59.7K on Nov 28 (Fear & Greed Extreme Fear: 12) with TOTAL at $2.06T, while DXY closed Nov 27 at 104.03 after touching a 20-month high of 104.57 intraweek; however, Global M2 holds at $104.2T (4-week trend up), perp funding remains near zero at 0.0038%, and BTC.D held firm at 58.45% — keeping the BTC Accumulation thesis intact as Dec 1 ISM Manufacturing and Dec 4 NFP are the next catalysts ahead of the Dec 9 FOMC decision.",
@@ -14,58 +14,58 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 59445,
+      "value": 59192,
       "format": "usd",
-      "change24h": -0.88081,
-      "change30d": -26.129
+      "change24h": -1.21518,
+      "change30d": -24.7842
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1649.28,
+      "value": 1641.35,
       "format": "usd",
-      "change24h": -1.34491,
-      "change30d": -29.1956
+      "change24h": -1.30126,
+      "change30d": -27.5141
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.02783767,
+      "value": 0.02775708,
       "format": "ratio",
-      "change24h": 0.04291098517586798,
-      "change30d": -4.732882526625173
+      "change24h": 0.0718964476004567,
+      "change30d": -4.803933291903244
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 57.73385082695511,
+      "value": 57.69219703272874,
       "format": "percent",
-      "change24h": 1.9309883441712028,
-      "change30d": -2.631730066056085
+      "change24h": 2.5417103432299637,
+      "change30d": -2.525987315995722
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 2067421841263.2454,
+      "value": 2061838598622.7607,
       "format": "usd-compact",
-      "change24h": -2.7132458824327212,
-      "change30d": -24.790311952159872
+      "change24h": -3.6710235577599706,
+      "change30d": -22.020011366435437
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 873819599464.4346,
+      "value": 872318611808.4645,
       "format": "usd-compact",
-      "change24h": -5.178152166569031,
-      "change30d": -21.7439871250886
+      "change24h": -6.828391442797453,
+      "change30d": -18.999267079588794
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 672465669184.2007,
+      "value": 671873993082.2351,
       "format": "usd-compact",
-      "change24h": -6.28829919186396,
-      "change30d": -18.693264009426684
+      "change24h": -8.366512636782476,
+      "change30d": -16.026901327875763
     },
     {
       "id": "dxy",
@@ -226,5 +226,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-11-28T15:50:07Z"
+  "cachedAtISO": "2026-11-29T00:48:55Z"
 }
