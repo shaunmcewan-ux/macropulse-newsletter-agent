@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:43:31.134Z",
+  "generatedAt": "2026-11-30T01:37:40.079Z",
   "dial": {
     "state": "BTC Accumulation",
     "summary": "Global M2 holding at $104.2T (4-week trend up) with ISM Manufacturing at 55.5% (10th consecutive expansion month) underpin a supportive macro backdrop; DXY at 104.03 (20-month high) and real yields at 2.73% remain headwinds, but BTC.D steady near 57.9% and TOTAL recovering from $2.06T to ~$2.12T with perp funding near zero (0.0035%) keep the BTC Accumulation thesis intact ahead of Dec 1 ISM Manufacturing, Dec 4 NFP, and the Dec 9 FOMC decision.",
@@ -14,66 +14,66 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 59973,
+      "value": 59843,
       "format": "usd",
-      "change24h": 1.21334,
-      "change30d": -22.1565
+      "change24h": 1.16342,
+      "change30d": -22.1868
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1661.64,
+      "value": 1649.88,
       "format": "usd",
-      "change24h": 1.02082,
-      "change30d": -25.3688
+      "change24h": 0.63063,
+      "change30d": -25.9563
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.0277484,
+      "value": 0.02756638,
       "format": "ratio",
-      "change24h": -0.11938380990518638,
-      "change30d": -3.6376165928550335
+      "change24h": -0.5663626154669257,
+      "change30d": -5.513534026699087
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 58.628653142590856,
+      "value": 58.67337114238769,
       "format": "percent",
-      "change24h": 4.518999707092597,
-      "change30d": -2.3260919644447706
+      "change24h": 4.381276531697442,
+      "change30d": -1.7027918693009572
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 2054585226572.3733,
+      "value": 2050385139472.979,
       "format": "usd-compact",
-      "change24h": -3.162735690502677,
-      "change30d": -21.123056226227394
+      "change24h": -3.0390187178197263,
+      "change30d": -21.25027235585248
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 850009580566.342,
+      "value": 847355056741.6346,
       "format": "usd-compact",
-      "change24h": -8.77428873212483,
-      "change30d": -18.309364033442165
+      "change24h": -8.506910551778265,
+      "change30d": -19.22234679548641
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 647261102761.393,
+      "value": 645535671769.4362,
       "format": "usd-compact",
-      "change24h": -11.478786256239495,
-      "change30d": -15.424830030907648
+      "change24h": -11.056617116308171,
+      "change30d": -16.57623860321462
     },
     {
       "id": "dxy",
       "label": "DXY (US Dollar Index)",
-      "value": 104.035,
+      "value": 104.197,
       "format": "index",
-      "change24h": 0.24861000028907712,
-      "change30d": 1.912169509124926
+      "change24h": 0.15571682606815604,
+      "change30d": 2.2722365089024534
     },
     {
       "id": "us500",
@@ -102,10 +102,10 @@
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3653.6,
+      "value": 3679.114,
       "format": "usd",
-      "change24h": 1.7868983078234573,
-      "change30d": -10.017276899566172
+      "change24h": 0.6983249397854205,
+      "change30d": -8.508882743802973
     }
   ],
   "indicators": [
@@ -226,5 +226,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-11-29T15:52:21Z"
+  "cachedAtISO": "2026-11-30T01:37:40Z"
 }
