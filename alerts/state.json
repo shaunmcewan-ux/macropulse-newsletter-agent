@@ -1,11 +1,8 @@
 {
-  "lastRunISO": "2026-11-29T20:05:08Z",
+  "lastRunISO": "2026-11-30T07:04:15Z",
   "priceAlerts": {
     "btc": { "pct": 3.7, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 59170 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
-    "btcd": { "pct": 3.232, "dir": "up", "ISO": "2026-11-22T15:05:10Z", "value": 58.03 },
-    "total2": { "pct": -6.353, "dir": "down", "ISO": "2026-11-22T15:05:10Z", "value": 883626857097 },
-    "total3": { "pct": -8.49, "dir": "down", "ISO": "2026-11-22T15:05:10Z", "value": 675268378586 },
     "gold": { "pct": -2.2, "dir": "down", "ISO": "2026-11-25T07:04:59Z", "value": 3556 },
     "us500": { "pct": 4.7, "dir": "up", "ISO": "2026-11-23T15:06:12Z", "value": 7181 }
   },
@@ -17,7 +14,6 @@
     "us-durables-oct-0.2pct-nov25-2026": "2026-11-26T15:05:22Z"
   },
   "news": {
-    "btc-direction-reversal-up57pct-59k-nov22": "2026-11-22T07:05:25Z",
     "saylor-dots-btc-buy-signal-nov23": "2026-11-23T07:05:42Z",
     "nvidia-huang-ceo-reinstatement-sp500-surge-nov23": "2026-11-23T15:06:12Z",
     "50bps-dec-hike-bets-abandoned-coindesk-nov23": "2026-11-24T07:05:06Z",
