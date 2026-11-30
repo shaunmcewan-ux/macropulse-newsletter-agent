@@ -1,21 +1,17 @@
 {
-  "lastRunISO": "2026-11-30T07:04:15Z",
+  "lastRunISO": "2026-11-30T15:05:36Z",
   "priceAlerts": {
     "btc": { "pct": 3.7, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 59170 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
-    "gold": { "pct": -2.2, "dir": "down", "ISO": "2026-11-25T07:04:59Z", "value": 3556 },
-    "us500": { "pct": 4.7, "dir": "up", "ISO": "2026-11-23T15:06:12Z", "value": 7181 }
+    "gold": { "pct": -2.2, "dir": "down", "ISO": "2026-11-25T07:04:59Z", "value": 3556 }
   },
   "releases": {
-    "US-Nov-FlashPMI-Nov23-2026": "2026-11-23T15:06:12Z",
     "pce-oct-print-nov25-2026": "2026-11-25T15:04:52Z",
     "us-gdp-q3-rev2-4.3pct-nov25-2026": "2026-11-26T15:05:22Z",
     "us-jobless-wkNov21-189k-nov25-2026": "2026-11-26T15:05:22Z",
     "us-durables-oct-0.2pct-nov25-2026": "2026-11-26T15:05:22Z"
   },
   "news": {
-    "saylor-dots-btc-buy-signal-nov23": "2026-11-23T07:05:42Z",
-    "nvidia-huang-ceo-reinstatement-sp500-surge-nov23": "2026-11-23T15:06:12Z",
     "50bps-dec-hike-bets-abandoned-coindesk-nov23": "2026-11-24T07:05:06Z",
     "btc-etf-570m-daily-outflow-nov24": "2026-11-24T07:05:06Z",
     "gold-pce-fears-reversal-nov25": "2026-11-25T07:04:59Z",
@@ -34,6 +30,8 @@
     "btc-etf-389m-fresh-daily-outflow-nov28-eve-2026": "2026-11-28T20:04:57Z",
     "btc-nov-20pct-monthly-loss-worst-jun2026": "2026-11-28T20:04:57Z",
     "wlfi-ath-low-justin-sun-fraud-trump-memecoin-atl-nov29-2026": "2026-11-29T20:05:08Z",
-    "btc-mining-cost-above-price-miner-capitulation-nov29-2026": "2026-11-29T20:05:08Z"
+    "btc-mining-cost-above-price-miner-capitulation-nov29-2026": "2026-11-29T20:05:08Z",
+    "btc-nov-close-23pct-worst-since-jun2022-nov30-2026": "2026-11-30T15:05:36Z",
+    "btc-equity-divergence-whale-accum-121k-nov30-2026": "2026-11-30T15:05:36Z"
   }
 }
