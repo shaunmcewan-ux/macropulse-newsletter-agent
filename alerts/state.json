@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-11-30T20:05:04Z",
+  "lastRunISO": "2026-12-01T07:05:07Z",
   "priceAlerts": {
     "btc": { "pct": 3.7, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 59170 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
@@ -33,6 +33,8 @@
     "btc-mining-cost-above-price-miner-capitulation-nov29-2026": "2026-11-29T20:05:08Z",
     "btc-nov-close-23pct-worst-since-jun2022-nov30-2026": "2026-11-30T15:05:36Z",
     "btc-equity-divergence-whale-accum-121k-nov30-2026": "2026-11-30T15:05:36Z",
-    "mstr-metaplanet-msci-removal-executes-nov30-2026": "2026-11-30T20:05:04Z"
+    "mstr-metaplanet-msci-removal-executes-nov30-2026": "2026-11-30T20:05:04Z",
+    "eth-whale-accum-18600-bitmine-12535-dec1-2026": "2026-12-01T07:05:07Z",
+    "fear-greed-12-extreme-fear-dec1-2026": "2026-12-01T07:05:07Z"
   }
 }
