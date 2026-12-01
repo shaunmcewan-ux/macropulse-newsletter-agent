@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-01T15:04:59Z",
+  "lastRunISO": "2026-12-01T20:07:20Z",
   "priceAlerts": {
     "btc": { "pct": 3.1, "dir": "up", "ISO": "2026-12-01T15:04:59Z", "value": 61000 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
@@ -35,6 +35,7 @@
     "mstr-metaplanet-msci-removal-executes-nov30-2026": "2026-11-30T20:05:04Z",
     "eth-whale-accum-18600-bitmine-12535-dec1-2026": "2026-12-01T07:05:07Z",
     "fear-greed-12-extreme-fear-dec1-2026": "2026-12-01T07:05:07Z",
-    "btc-etf-9th-consecutive-outflow-423m-nov30-2026": "2026-12-01T15:04:59Z"
+    "btc-etf-9th-consecutive-outflow-423m-nov30-2026": "2026-12-01T15:04:59Z",
+    "btc-etf-6.2b-nov-final-confirmed-dec1-2026": "2026-12-01T20:07:20Z"
   }
 }
