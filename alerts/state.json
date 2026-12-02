@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-02T15:04:56Z",
+  "lastRunISO": "2026-12-02T20:03:48Z",
   "priceAlerts": {
     "btc": { "pct": 4.36, "dir": "up", "ISO": "2026-12-02T07:04:45Z", "value": 60555 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
@@ -44,6 +44,8 @@
     "btc-etf-6.2b-nov-final-confirmed-dec1-2026": "2026-12-01T20:07:20Z",
     "anthropic-ai-crypto-scare-faded-btc-rebound-dec1-2026": "2026-12-02T07:04:45Z",
     "btc-etf-10th-outflow-314m-dec2-2026": "2026-12-02T15:04:56Z",
-    "alt-cap-dump-total3-8pct-dec2-2026": "2026-12-02T15:04:56Z"
+    "alt-cap-dump-total3-8pct-dec2-2026": "2026-12-02T15:04:56Z",
+    "us-10yr-yield-breaks-5pct-rate-hike-dec2-2026": "2026-12-02T20:03:48Z",
+    "fear-greed-9-new-low-dec2-2026": "2026-12-02T20:03:48Z"
   }
 }
