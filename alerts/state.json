@@ -1,7 +1,7 @@
 {
-  "lastRunISO": "2026-12-01T20:07:20Z",
+  "lastRunISO": "2026-12-02T07:04:45Z",
   "priceAlerts": {
-    "btc": { "pct": 3.1, "dir": "up", "ISO": "2026-12-01T15:04:59Z", "value": 61000 },
+    "btc": { "pct": 4.36, "dir": "up", "ISO": "2026-12-02T07:04:45Z", "value": 60555 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
     "gold": { "pct": -2.2, "dir": "down", "ISO": "2026-11-25T07:04:59Z", "value": 3556 }
   },
@@ -36,6 +36,7 @@
     "eth-whale-accum-18600-bitmine-12535-dec1-2026": "2026-12-01T07:05:07Z",
     "fear-greed-12-extreme-fear-dec1-2026": "2026-12-01T07:05:07Z",
     "btc-etf-9th-consecutive-outflow-423m-nov30-2026": "2026-12-01T15:04:59Z",
-    "btc-etf-6.2b-nov-final-confirmed-dec1-2026": "2026-12-01T20:07:20Z"
+    "btc-etf-6.2b-nov-final-confirmed-dec1-2026": "2026-12-01T20:07:20Z",
+    "anthropic-ai-crypto-scare-faded-btc-rebound-dec1-2026": "2026-12-02T07:04:45Z"
   }
 }
