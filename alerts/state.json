@@ -1,16 +1,21 @@
 {
-  "lastRunISO": "2026-12-02T07:04:45Z",
+  "lastRunISO": "2026-12-02T15:04:56Z",
   "priceAlerts": {
     "btc": { "pct": 4.36, "dir": "up", "ISO": "2026-12-02T07:04:45Z", "value": 60555 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
-    "gold": { "pct": -2.2, "dir": "down", "ISO": "2026-11-25T07:04:59Z", "value": 3556 }
+    "gold": { "pct": -2.2, "dir": "down", "ISO": "2026-11-25T07:04:59Z", "value": 3556 },
+    "btcd": { "pct": 2.18, "dir": "up", "ISO": "2026-12-02T15:04:56Z", "value": 57.70 },
+    "total": { "pct": -4.12, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 2090032250646 },
+    "total2": { "pct": -6.83, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 884174592348 },
+    "total3": { "pct": -8.22, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 678812033847 }
   },
   "releases": {
     "pce-oct-print-nov25-2026": "2026-11-25T15:04:52Z",
     "us-gdp-q3-rev2-4.3pct-nov25-2026": "2026-11-26T15:05:22Z",
     "us-jobless-wkNov21-189k-nov25-2026": "2026-11-26T15:05:22Z",
     "us-durables-oct-0.2pct-nov25-2026": "2026-11-26T15:05:22Z",
-    "ism-mfg-pmi-nov-55.4-dec1-2026": "2026-12-01T15:04:59Z"
+    "ism-mfg-pmi-nov-55.4-dec1-2026": "2026-12-01T15:04:59Z",
+    "adp-nov-76k-dec2-2026": "2026-12-02T15:04:56Z"
   },
   "news": {
     "gold-pce-fears-reversal-nov25": "2026-11-25T07:04:59Z",
@@ -37,6 +42,8 @@
     "fear-greed-12-extreme-fear-dec1-2026": "2026-12-01T07:05:07Z",
     "btc-etf-9th-consecutive-outflow-423m-nov30-2026": "2026-12-01T15:04:59Z",
     "btc-etf-6.2b-nov-final-confirmed-dec1-2026": "2026-12-01T20:07:20Z",
-    "anthropic-ai-crypto-scare-faded-btc-rebound-dec1-2026": "2026-12-02T07:04:45Z"
+    "anthropic-ai-crypto-scare-faded-btc-rebound-dec1-2026": "2026-12-02T07:04:45Z",
+    "btc-etf-10th-outflow-314m-dec2-2026": "2026-12-02T15:04:56Z",
+    "alt-cap-dump-total3-8pct-dec2-2026": "2026-12-02T15:04:56Z"
   }
 }
