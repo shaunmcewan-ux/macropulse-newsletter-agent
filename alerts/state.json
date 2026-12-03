@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-03T15:03:36Z",
+  "lastRunISO": "2026-12-03T20:05:41Z",
   "priceAlerts": {
     "btc": { "pct": 13.2, "dir": "down", "ISO": "2026-12-03T15:03:36Z", "value": 52000 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
@@ -43,6 +43,7 @@
     "us-10yr-yield-breaks-5pct-rate-hike-dec2-2026": "2026-12-02T20:03:48Z",
     "fear-greed-9-new-low-dec2-2026": "2026-12-02T20:03:48Z",
     "btc-5pct-drop-57k-nfp-caution-dec3-2026": "2026-12-03T07:06:19Z",
-    "nsa-cisa-quantum-warning-btc-crash-52k-dec3-2026": "2026-12-03T15:03:36Z"
+    "nsa-cisa-quantum-warning-btc-crash-52k-dec3-2026": "2026-12-03T15:03:36Z",
+    "btc-approaches-50k-realized-break-2b-liq-dec3-2026": "2026-12-03T20:05:41Z"
   }
 }

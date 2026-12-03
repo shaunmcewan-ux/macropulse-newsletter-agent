@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-03T15:03:36Z",
+  "ts": "2026-12-03T20:05:41Z",
   "title": "MacroPulse Alert",
   "priority": "high",
-  "message": "BTC -13% (24h) ~$52K — NSA/CISA quantum-upgrade warning + $2B+ liquidations\nISM Services PMI (Nov) 55.8 vs 54.6 est, 54.5 prior — beat; 29th straight expansion\nNFP (Nov) due tomorrow 08:30 ET — consensus ~130K, prior 165K (Oct)"
+  "message": "BTC extends to ~$51K, breaks on-chain realized cost basis ~$52.9K; $2.1B liquidated (15% 24h, 5x threshold)\nGlassnode: weekly close below $54K flags potential multi-year support test\nNFP (Nov) due Fri 08:30 ET — consensus ~90K vs 165K prior (ADP 76K), last major print before Dec 9 FOMC\nDec 9 FOMC: ~91% odds 25bps hike priced in (10yr yield above 5%)"
 }
