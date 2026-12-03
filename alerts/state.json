@@ -1,7 +1,7 @@
 {
-  "lastRunISO": "2026-12-03T07:06:19Z",
+  "lastRunISO": "2026-12-03T15:03:36Z",
   "priceAlerts": {
-    "btc": { "pct": 5.12, "dir": "down", "ISO": "2026-12-03T07:06:19Z", "value": 56856 },
+    "btc": { "pct": 13.2, "dir": "down", "ISO": "2026-12-03T15:03:36Z", "value": 52000 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
     "btcd": { "pct": 2.18, "dir": "up", "ISO": "2026-12-02T15:04:56Z", "value": 57.70 },
     "total": { "pct": -4.12, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 2090032250646 },
@@ -13,7 +13,8 @@
     "us-jobless-wkNov21-189k-nov25-2026": "2026-11-26T15:05:22Z",
     "us-durables-oct-0.2pct-nov25-2026": "2026-11-26T15:05:22Z",
     "ism-mfg-pmi-nov-55.4-dec1-2026": "2026-12-01T15:04:59Z",
-    "adp-nov-76k-dec2-2026": "2026-12-02T15:04:56Z"
+    "adp-nov-76k-dec2-2026": "2026-12-02T15:04:56Z",
+    "ism-services-pmi-nov-55.8-dec3-2026": "2026-12-03T15:03:36Z"
   },
   "news": {
     "swiss-btc-etf-six-exchange-nov26-2026": "2026-11-26T15:05:22Z",
@@ -41,6 +42,7 @@
     "alt-cap-dump-total3-8pct-dec2-2026": "2026-12-02T15:04:56Z",
     "us-10yr-yield-breaks-5pct-rate-hike-dec2-2026": "2026-12-02T20:03:48Z",
     "fear-greed-9-new-low-dec2-2026": "2026-12-02T20:03:48Z",
-    "btc-5pct-drop-57k-nfp-caution-dec3-2026": "2026-12-03T07:06:19Z"
+    "btc-5pct-drop-57k-nfp-caution-dec3-2026": "2026-12-03T07:06:19Z",
+    "nsa-cisa-quantum-warning-btc-crash-52k-dec3-2026": "2026-12-03T15:03:36Z"
   }
 }

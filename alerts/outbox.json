@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-03T07:06:19Z",
+  "ts": "2026-12-03T15:03:36Z",
   "title": "MacroPulse Alert",
-  "priority": "default",
-  "message": "BTC -5.12% (24h) → ~$56,856 | risk-off extends, 11th consecutive ETF outflow day\nNFP (Nov) due Fri Dec 4 08:30 ET — consensus ~85K vs 165K prior; Dec 9 FOMC hike in play\nISM Services PMI (Nov) due today 10:00 ET — prior 54.5, forecast ~54.5"
+  "priority": "high",
+  "message": "BTC -13% (24h) ~$52K — NSA/CISA quantum-upgrade warning + $2B+ liquidations\nISM Services PMI (Nov) 55.8 vs 54.6 est, 54.5 prior — beat; 29th straight expansion\nNFP (Nov) due tomorrow 08:30 ET — consensus ~130K, prior 165K (Oct)"
 }
