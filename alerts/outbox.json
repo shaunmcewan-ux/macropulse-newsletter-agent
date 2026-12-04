@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-03T20:05:41Z",
+  "ts": "2026-12-04T07:04:57Z",
   "title": "MacroPulse Alert",
   "priority": "high",
-  "message": "BTC extends to ~$51K, breaks on-chain realized cost basis ~$52.9K; $2.1B liquidated (15% 24h, 5x threshold)\nGlassnode: weekly close below $54K flags potential multi-year support test\nNFP (Nov) due Fri 08:30 ET — consensus ~90K vs 165K prior (ADP 76K), last major print before Dec 9 FOMC\nDec 9 FOMC: ~91% odds 25bps hike priced in (10yr yield above 5%)"
+  "message": "BTC -9.2% (24h) → $51,289 | 2-year low, realized price under pressure\nTOTAL mkt cap -8.1% (24h) → $1.88T\nBTC $8.1B losses since Nov peak; market at extreme fear\nNFP (Nov) prints 13:30 GMT today | consensus 86-90k, prior +165k\nFOMC Dec 9: rate hike ~91% priced"
 }

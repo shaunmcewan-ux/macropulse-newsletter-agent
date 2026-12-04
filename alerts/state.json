@@ -1,26 +1,19 @@
 {
-  "lastRunISO": "2026-12-03T20:05:41Z",
+  "lastRunISO": "2026-12-04T07:04:57Z",
   "priceAlerts": {
-    "btc": { "pct": 13.2, "dir": "down", "ISO": "2026-12-03T15:03:36Z", "value": 52000 },
+    "btc": { "pct": 9.2, "dir": "down", "ISO": "2026-12-04T07:04:57Z", "value": 51289 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
     "btcd": { "pct": 2.18, "dir": "up", "ISO": "2026-12-02T15:04:56Z", "value": 57.70 },
-    "total": { "pct": -4.12, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 2090032250646 },
-    "total2": { "pct": -6.83, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 884174592348 },
-    "total3": { "pct": -8.22, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 678812033847 }
+    "total": { "pct": 8.08, "dir": "down", "ISO": "2026-12-04T07:04:57Z", "value": 1880000000000 },
+    "total2": { "pct": 6.83, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 884174592348 },
+    "total3": { "pct": 8.22, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 678812033847 }
   },
   "releases": {
-    "us-gdp-q3-rev2-4.3pct-nov25-2026": "2026-11-26T15:05:22Z",
-    "us-jobless-wkNov21-189k-nov25-2026": "2026-11-26T15:05:22Z",
-    "us-durables-oct-0.2pct-nov25-2026": "2026-11-26T15:05:22Z",
     "ism-mfg-pmi-nov-55.4-dec1-2026": "2026-12-01T15:04:59Z",
     "adp-nov-76k-dec2-2026": "2026-12-02T15:04:56Z",
     "ism-services-pmi-nov-55.8-dec3-2026": "2026-12-03T15:03:36Z"
   },
   "news": {
-    "swiss-btc-etf-six-exchange-nov26-2026": "2026-11-26T15:05:22Z",
-    "dec-fomc-hike-94-98pct-priced-nov26-2026": "2026-11-26T15:05:22Z",
-    "btc-7b-options-expiry-nov27-2026": "2026-11-26T20:05:51Z",
-    "btc-264m-short-liq-thanksgiving-nov26-2026": "2026-11-26T20:05:51Z",
     "btc-6.8b-options-settled-61.6k-no-swing-nov27-2026": "2026-11-27T15:05:45Z",
     "btc-etf-5.39b-nov-outflows-confirmed-nov27-2026": "2026-11-27T15:05:45Z",
     "usd1-binance-depeg-0.94-nov28-2026": "2026-11-28T15:04:45Z",
@@ -44,6 +37,7 @@
     "fear-greed-9-new-low-dec2-2026": "2026-12-02T20:03:48Z",
     "btc-5pct-drop-57k-nfp-caution-dec3-2026": "2026-12-03T07:06:19Z",
     "nsa-cisa-quantum-warning-btc-crash-52k-dec3-2026": "2026-12-03T15:03:36Z",
-    "btc-approaches-50k-realized-break-2b-liq-dec3-2026": "2026-12-03T20:05:41Z"
+    "btc-approaches-50k-realized-break-2b-liq-dec3-2026": "2026-12-03T20:05:41Z",
+    "btc-2yr-low-51k-dec4-2026": "2026-12-04T07:04:57Z"
   }
 }
