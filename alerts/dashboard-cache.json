@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T16:53:27.569Z",
+  "generatedAt": "2026-12-04T09:59:35.311Z",
   "dial": {
     "state": "Risk Off",
-    "summary": "DXY broke above 105 to a 21-month high on December 3 as FOMC rate-hike odds hold near 96% for December 9; 10-year TIPS real yields remain at 2.78% (above the 2% headwind threshold) and total crypto market cap sits near $2.08T — well below October's $2.6T peak; Global M2 continues its slow grind higher and BTC funding rates remain near-zero, but these green shoots are insufficient to shift the dominant risk-off macro regime.",
+    "summary": "BTC crashed to ~$52,700–$53,870 (-11% in 24h) on December 4 with total crypto market cap falling below $2T and Fear & Greed at 12 (Extreme Fear); 10-year TIPS real yields climbed to 2.89% (above the 2% headwind threshold), DXY holds above 105 at multi-year highs ahead of November NFP, and FOMC rate-hike odds sit near 94–96% for December 9 — the macro regime remains decisively risk-off with no signs of stabilisation.",
     "states": [
       "BTC Accumulation",
       "Alt Rotation",
@@ -14,66 +14,66 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 54255,
+      "value": 50454,
       "format": "usd",
-      "change24h": -9.42143,
-      "change30d": -29.4263
+      "change24h": -4.56,
+      "change30d": -34.5582
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1616.93,
+      "value": 1544.01,
       "format": "usd",
-      "change24h": -3.47934,
-      "change30d": -29.6157
+      "change24h": 1.05711,
+      "change30d": -32.6959
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.02978989,
+      "value": 0.0305001,
       "format": "ratio",
-      "change24h": 6.075993609124006,
-      "change30d": -6.437916017019927
+      "change24h": 5.068935643209284,
+      "change30d": -3.1926756738068676
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 55.95207050611468,
+      "value": 55.7683089659562,
       "format": "percent",
-      "change24h": -0.8249957988903933,
-      "change30d": -5.148560935287611
+      "change24h": 4.634860285351783,
+      "change30d": -6.807004382625314
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1946451233529.9456,
+      "value": 1815560393105.9482,
       "format": "usd-compact",
-      "change24h": -8.666673896660578,
-      "change30d": -25.45189772459843
+      "change24h": -8.817061790107173,
+      "change30d": -30.01836850404983
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 857371466978.1315,
+      "value": 803053063615.094,
       "format": "usd-compact",
-      "change24h": -7.686030938725577,
-      "change30d": -19.59904664395311
+      "change24h": -13.663702002878875,
+      "change30d": -22.75048893939181
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 660241898865.9069,
+      "value": 614977469501.4347,
       "format": "usd-compact",
-      "change24h": -8.876298367746283,
-      "change30d": -16.408623662414488
+      "change24h": -17.37008601227406,
+      "change30d": -19.283152792190037
     },
     {
       "id": "dxy",
       "label": "DXY (US Dollar Index)",
-      "value": 105.032,
+      "value": 105.217,
       "format": "index",
-      "change24h": 0.18122508155128453,
-      "change30d": 3.24483195879329
+      "change24h": 0.15706507253549865,
+      "change30d": 3.4236341832622372
     },
     {
       "id": "us500",
@@ -86,10 +86,10 @@
     {
       "id": "ftse",
       "label": "FTSE 100",
-      "value": 10926.53,
+      "value": 10976.82,
       "format": "index",
-      "change24h": 0.02233595658769297,
-      "change30d": 1.5354092906990922
+      "change24h": 0.460255909241077,
+      "change30d": 3.1919814087811833
     },
     {
       "id": "oil",
@@ -102,10 +102,10 @@
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3743.63,
+      "value": 3639.034,
       "format": "usd",
-      "change24h": 2.271001229340257,
-      "change30d": -5.136177502077887
+      "change24h": -2.5338811454773293,
+      "change30d": -7.402772547303278
     }
   ],
   "indicators": [
@@ -115,7 +115,7 @@
       "value": "$104.2T",
       "trend": "up",
       "status": "supportive",
-      "note": "Four-economy basket (US, China, euro area, Japan) at $104,174B ($104.2T) as of November 27, 2026 per StreetStats — no December data indexed yet; US M2 component $23.489T (+5.69% YoY per Fed H.6); 4-week trend UP — Oct 27 ~$103.9T vs Nov 27 $104.2T (+$0.3T); no YoY contraction; status supportive (4-week trend up); next US M2 release December 22, 2026."
+      "note": "Four-economy basket (US, China, euro area, Japan) at ~$104.2T as of December 1, 2026 per StreetStats; US M2 component ~$23.5T (+~6% YoY); 4-week trend UP — Nov 4 ~$104.0T vs Dec 1 ~$104.2T (+$0.2T); no YoY contraction; status supportive (4-week trend up); next US M2 release December 22, 2026."
     },
     {
       "tier": 1,
@@ -123,31 +123,31 @@
       "value": "55.4",
       "trend": "flat",
       "status": "neutral",
-      "note": "November 2026 ISM Manufacturing PMI confirmed at 55.4% (released December 1, 2026), down 0.1pp from October's 55.5%; 11th consecutive expansion month; New Orders 56.9, Employment 54.2, Prices Paid fell 5.0pp to 70.2; 4-week trend FLAT (Oct 55.5 → Nov 55.4 = -0.1pp, within flat threshold); status neutral (above 50 but not rising on 4-week basis; ISM Services November 2026 release due December 3 at 10:00 AM ET with October at 54.5)."
+      "note": "November 2026 ISM Manufacturing PMI confirmed at 55.4% (released December 1, 2026), down 0.1pp from October's 55.5%; 11th consecutive expansion month; New Orders 56.9, Production 54.8, Employment 54.2, Prices Paid 70.2 (-5.0pp); 4-week trend FLAT (Oct 55.5 → Nov 55.4 = -0.1pp, within flat threshold); status neutral (above 50 but not rising on 4-week basis)."
     },
     {
       "tier": 1,
       "name": "DXY (US Dollar Index)",
-      "value": "105.00",
+      "value": "105.05",
       "trend": "up",
       "status": "headwind",
-      "note": "ICE DXY broke above 105.00 on December 3, 2026 — a 21-month high per FinScans — extending a six-day winning streak; December 2 close was 104.84; 4-week trend UP — Oct 27 ~102.0 vs Dec 3 ~105.0 = +3.0pts (+2.9%); Fed rate-hike odds at ~96% for December 9 FOMC meeting driving dollar strength; status headwind (ICE DXY 105.00 above 100 threshold); FRED DTWEXBGS API blocked."
+      "note": "ICE DXY above 105.00 on December 4, 2026 — multi-year high, firming ahead of November NFP; Dec 4 ~105.05 per DealPlexus/CNBC; 4-week trend UP — Nov 4 ~103.0 vs Dec 4 ~105.05 = +2.1pts (+2.0%); FOMC rate-hike odds near 94–96% for December 9 driving dollar strength; status headwind (ICE DXY 105.05 above 100 threshold); FRED DTWEXBGS API inaccessible from cloud environment."
     },
     {
       "tier": 1,
       "name": "Real Yields (US10Y - CPI)",
-      "value": "2.78%",
+      "value": "2.89%",
       "trend": "up",
       "status": "headwind",
-      "note": "10-year TIPS real yield (DFII10) 2.78% as of November 30, 2026 per Plain Vitals/FRED secondary sources; 10yr nominal hit 5.056% on Dec 1 (CNBC) with breakeven ~2.19% implying real ~2.86% on that day; range for Dec 1-2 cited at 2.85–2.91% by Au79 commentary; 4-week trend UP — Oct 30 ~2.60% vs Nov 30 ~2.78% = +18bps; status headwind (above 2% and rising); FRED DFII10 API blocked."
+      "note": "10-year TIPS real yield (DFII10) ~2.89% as of December 3, 2026 per Au79 Macro/WatchGold/StreetStats aggregators; up from ~2.78% on Nov 30 and ~2.60% on Oct 30; 4-week trend UP — Nov 4 ~2.62% vs Dec 3 ~2.89% = +27bps; status headwind (above 2% and rising); FRED DFII10 API inaccessible from cloud environment."
     },
     {
       "tier": 1,
       "name": "2s10s Yield Curve",
-      "value": "+0.19%",
+      "value": "+0.22%",
       "trend": "down",
       "status": "neutral",
-      "note": "2s10s spread at +19bps as of November 30, 2026 close per US Treasury par yield curve (10yr 4.93%, 2yr 4.74%); 4-week comparison: Oct 27 +0.29% vs Nov 30 +0.19% = DOWN (flattened ~10bps over 4 weeks); curve remains positive but continued rate-hike pricing is compressing the spread; status neutral (positive but flattening, well above -50bps headwind threshold)."
+      "note": "2s10s spread at +21.6bps as of December 3, 2026 close per Longbridge (10yr 5.0744%, 2yr 4.8581%); 4-week comparison: Nov 4 ~+28bps vs Dec 3 +21.6bps = DOWN (flattened ~6bps over 4 weeks); curve remains positive; status neutral (positive but flattening, well above -50bps headwind threshold)."
     },
     {
       "tier": 1,
@@ -155,54 +155,47 @@
       "value": "$6.73T",
       "trend": "flat",
       "status": "supportive",
-      "note": "WALCL at $6,732.04B ($6.73T) as of November 25, 2026 per Fed H.4.1 (released Nov 27); December 3 H.4.1 release (covering Dec 2 week) due today but not yet indexed; 4-week comparison: Oct 28 $6,745.64B → Nov 25 $6,732.04B = -$13.6B = -0.20%, within flat threshold; balance sheet stable in $6.7T–$6.8T range since March 2026 with QT effectively paused; status supportive."
+      "note": "WALCL at $6,732,044M ($6.73T) as of November 25, 2026 per FRED H.4.1 (released Nov 27); December 2 weekly H.4.1 due December 4 but not yet indexed; 4-week comparison: Oct 28 $6,745.6B → Nov 25 $6,732.0B = -$13.6B = -0.20%, within flat threshold; balance sheet stable in $6.7T–$6.8T range; QT effectively paused; status supportive."
     },
     {
       "tier": 3,
       "name": "BTC Funding Rates (perps avg)",
-      "value": "0.0066%",
-      "trend": "up",
+      "value": "-0.0070%",
+      "trend": "down",
       "status": "supportive",
-      "note": "BTC perpetual futures OI-weighted average funding rate 0.0066% per 8h as of December 2–3, 2026 per CoinGlass BTC page (high 0.0179%, low -0.0097%; Binance/Bybit each at 0.0100%); up from 0.0032% four weeks ago but still near-zero; 4-week trend UP (slight uptick but no speculative excess); Bitcoin price ~$59,500 on Dec 2 at ~57.6% BTC dominance; status supportive (well below 0.04% headwind threshold)."
+      "note": "BTC perp OI-weighted funding rate ~-0.0070% per 8h as of December 4, 2026 per CoinGlass; down from ~+0.0032% four weeks ago amid sharp BTC selloff to ~$52,700–$53,870 (-11% in 24h); Fear & Greed index = 12 (Extreme Fear); market leaning short, funding slightly negative; 4-week trend DOWN; status supportive (near zero / slightly negative, well below 0.04% headwind threshold)."
     },
     {
       "tier": 3,
       "name": "Stablecoin Dominance",
-      "value": "13.0%",
+      "value": "14.6%",
       "trend": "up",
       "status": "neutral",
-      "note": "Stablecoin dominance ~13.0% as of December 1–3, 2026 (Au79 Dec 1: stablecoin cap $278B / total crypto $2.155T = 12.9%; DefiLlama Dec 2: stablecoin total $278.6B; total crypto market cap ~$2.08–2.16T); 4-week trend UP — Oct 27 ~11.5% (total $2.6T) to Dec 3 ~13.0%; dominance rising as TOTAL market cap fell faster than stablecoin cap over the period; status neutral (dominance rising, but total crypto market cap also fell from Oct 27 $2.6T — headwind requires both rising simultaneously)."
+      "note": "Stablecoin dominance ~14.6% as of December 4, 2026 (DefiLlama stablecoin cap ~$278B / TradingView total crypto ~$1.89–1.92T); 4-week trend UP — Oct 27 ~11.5% (total $2.6T) to Dec 4 ~14.6% (total ~$1.9T); dominance rising due to total market cap contraction, not simultaneous stablecoin inflows; status neutral (dominance rising, but total crypto market cap fell sharply — headwind requires both rising simultaneously)."
     }
   ],
   "upcoming": [
-    {
-      "date": "2026-12-04",
-      "title": "NFP (November 2026 Jobs Report)",
-      "category": "Labor",
-      "importance": "high",
-      "note": "BLS releases November 2026 Non-Farm Payrolls at 8:30 AM ET; the last major labor market print before the December 9 FOMC decision; a print above 200K alongside low unemployment locks in the rate-hike case; average hourly earnings closely watched for second-round services-inflation signals; unemployment rate and labor force participation feed into the December SEP dot plot."
-    },
     {
       "date": "2026-12-09",
       "title": "FOMC Rate Decision (December 2026)",
       "category": "Fed",
       "importance": "high",
-      "note": "Federal Reserve FOMC meeting December 8–9; rate decision and Summary of Economic Projections (dot plot) released at 2:00 PM ET on December 9, followed by Chair Warsh press conference at 2:30 PM ET; final scheduled FOMC meeting of 2026; market odds near 96% for a hike; December dot plot will set 2027 rate path expectations; DXY above 105 and 10yr Treasury at 4.93–5.06% reflect full hike pricing."
+      "note": "Federal Reserve FOMC meeting December 8–9; rate decision and Summary of Economic Projections (dot plot) released at 2:00 PM ET on December 9, followed by Chair Warsh press conference at 2:30 PM ET; final scheduled FOMC meeting of 2026; market odds near 94–96% for a 25bp hike; December dot plot will set 2027 rate path expectations; DXY above 105 and 10yr Treasury at ~5.07% reflect full hike pricing."
     },
     {
       "date": "2026-12-10",
       "title": "CPI (November 2026)",
       "category": "Inflation",
       "importance": "high",
-      "note": "BLS releases November 2026 Consumer Price Index at 8:30 AM ET; published one day after the December 9 FOMC decision, so the committee votes without it — but it will heavily influence February 2027 FOMC meeting pricing; October CPI surprised at +0.4% MoM; core CPI (ex-food & energy) and shelter/services components are the key watches; a hot print would cement expectations for continued rate hikes into 2027."
+      "note": "BLS releases November 2026 Consumer Price Index at 8:30 AM ET; published one day after the December 9 FOMC decision, so the committee votes without it — but it will heavily influence February 2027 FOMC meeting pricing; October CPI surprised at +0.4% MoM; core CPI (ex-food & energy) and shelter/services components are the key watches; date confirmed per BLS December 2026 release schedule."
     }
   ],
   "sources": {
     "crypto": "CoinGecko",
     "tradfi": "FRED + Stooq",
     "marketsEndpoint": "markets",
-    "indicators": "2026-12-03",
-    "calendar": "2026-12-03"
+    "indicators": "2026-12-04",
+    "calendar": "2026-12-04"
   },
   "degraded": {
     "markets": false,
@@ -212,5 +205,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-03T16:53:27Z"
+  "cachedAtISO": "2026-12-04T09:59:35Z"
 }
