@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-04T07:04:57Z",
+  "lastRunISO": "2026-12-04T15:05:06Z",
   "priceAlerts": {
     "btc": { "pct": 9.2, "dir": "down", "ISO": "2026-12-04T07:04:57Z", "value": 51289 },
     "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
@@ -11,7 +11,8 @@
   "releases": {
     "ism-mfg-pmi-nov-55.4-dec1-2026": "2026-12-01T15:04:59Z",
     "adp-nov-76k-dec2-2026": "2026-12-02T15:04:56Z",
-    "ism-services-pmi-nov-55.8-dec3-2026": "2026-12-03T15:03:36Z"
+    "ism-services-pmi-nov-55.8-dec3-2026": "2026-12-03T15:03:36Z",
+    "nfp-nov-2026-neg6k-dec4-2026": "2026-12-04T15:05:06Z"
   },
   "news": {
     "btc-6.8b-options-settled-61.6k-no-swing-nov27-2026": "2026-11-27T15:05:45Z",

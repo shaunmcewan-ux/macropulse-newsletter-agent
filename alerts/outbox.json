@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-04T07:04:57Z",
+  "ts": "2026-12-04T15:05:06Z",
   "title": "MacroPulse Alert",
-  "priority": "high",
-  "message": "BTC -9.2% (24h) → $51,289 | 2-year low, realized price under pressure\nTOTAL mkt cap -8.1% (24h) → $1.88T\nBTC $8.1B losses since Nov peak; market at extreme fear\nNFP (Nov) prints 13:30 GMT today | consensus 86-90k, prior +165k\nFOMC Dec 9: rate hike ~91% priced"
+  "priority": "default",
+  "message": "NFP Nov 2026: -6K vs +80K consensus — shock miss; unemployment 4.0% (est. 4.1%). Dec 9-10 FOMC rate cut odds repriced.\nBTC ~$52K — rebounded off $50K low today; 24h price move suppressed (morning alert still active at -9.2%)."
 }
