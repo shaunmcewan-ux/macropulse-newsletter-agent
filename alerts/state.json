@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-05T15:04:34Z",
+  "lastRunISO": "2026-12-05T20:05:11Z",
   "priceAlerts": {
     "btc": { "pct": 15.71, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": 43866 },
     "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
@@ -43,6 +43,8 @@
     "btc-flash-crash-41980-new-2026-low-dec5-2026": "2026-12-05T15:04:34Z",
     "crypto-liquidations-3.9b-dec5-2026": "2026-12-05T15:04:34Z",
     "btc-etf-715m-outflow-dec4-single-day-record-dec5-2026": "2026-12-05T15:04:34Z",
-    "fomc-dec8-9-91pct-rate-hike-priced-dec5-2026": "2026-12-05T15:04:34Z"
+    "fomc-dec8-9-91pct-rate-hike-priced-dec5-2026": "2026-12-05T15:04:34Z",
+    "crypto-liquidations-4.34b-dec5-2026": "2026-12-05T20:05:11Z",
+    "btc-nears-40k-41399-reuters-dec5-2026": "2026-12-05T20:05:11Z"
   }
 }
