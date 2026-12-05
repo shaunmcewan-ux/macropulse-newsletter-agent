@@ -1,8 +1,8 @@
 {
-  "lastRunISO": "2026-12-04T20:04:22Z",
+  "lastRunISO": "2026-12-05T07:04:44Z",
   "priceAlerts": {
-    "btc": { "pct": 9.2, "dir": "down", "ISO": "2026-12-04T07:04:57Z", "value": 51289 },
-    "eth": { "pct": 4.5, "dir": "down", "ISO": "2026-11-28T15:04:45Z", "value": 1650 },
+    "btc": { "pct": 15.71, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": 43866 },
+    "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
     "btcd": { "pct": 2.18, "dir": "up", "ISO": "2026-12-02T15:04:56Z", "value": 57.70 },
     "total": { "pct": 8.08, "dir": "down", "ISO": "2026-12-04T07:04:57Z", "value": 1880000000000 },
     "total2": { "pct": 6.83, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 884174592348 },
@@ -15,8 +15,6 @@
     "nfp-nov-2026-neg6k-dec4-2026": "2026-12-04T15:05:06Z"
   },
   "news": {
-    "btc-6.8b-options-settled-61.6k-no-swing-nov27-2026": "2026-11-27T15:05:45Z",
-    "btc-etf-5.39b-nov-outflows-confirmed-nov27-2026": "2026-11-27T15:05:45Z",
     "usd1-binance-depeg-0.94-nov28-2026": "2026-11-28T15:04:45Z",
     "btc-etf-578b-nov-monthly-outflows-record-nov28-2026": "2026-11-28T15:04:45Z",
     "fed-dec9-fomc-blackout-starts-nov28-2026": "2026-11-28T20:04:57Z",
@@ -39,6 +37,8 @@
     "btc-5pct-drop-57k-nfp-caution-dec3-2026": "2026-12-03T07:06:19Z",
     "nsa-cisa-quantum-warning-btc-crash-52k-dec3-2026": "2026-12-03T15:03:36Z",
     "btc-approaches-50k-realized-break-2b-liq-dec3-2026": "2026-12-03T20:05:41Z",
-    "btc-2yr-low-51k-dec4-2026": "2026-12-04T07:04:57Z"
+    "btc-2yr-low-51k-dec4-2026": "2026-12-04T07:04:57Z",
+    "btc-crash-44k-dec5-2026-down-15pct": "2026-12-05T07:04:44Z",
+    "eth-alts-crash-dec5-2026-down-15pct": "2026-12-05T07:04:44Z"
   }
 }
