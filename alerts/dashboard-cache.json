@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T01:15:38.880Z",
+  "generatedAt": "2026-12-06T15:58:01.283Z",
   "dial": {
     "state": "Risk Off",
-    "summary": "BTC extended its crash to ~$43,700 (-17% in 24h) on December 5 with total crypto market cap collapsing to an estimated $1.57T; 10-year TIPS real yields ticked up to 2.95%, DXY holds near 104.84 despite a soft November NFP, and the December 9 FOMC meeting approaches with rate-hike odds elevated — the macro regime remains decisively risk-off with no technical floor yet established in crypto.",
+    "summary": "BTC stabilizes near $44,000–$44,500 on December 6 as total crypto market recovers to roughly $1.68T (Fear & Greed index at 9, Extreme Fear); 10-year TIPS real yields eased one notch to 2.91% while DXY holds ~104.95 — the double headwind from elevated real yields and a strong dollar persists ahead of the December 9 FOMC decision, keeping the macro regime decisively risk-off with no technical floor yet established in crypto.",
     "states": [
       "BTC Accumulation",
       "Alt Rotation",
@@ -14,58 +14,58 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 43117,
+      "value": 46572,
       "format": "usd",
-      "change24h": -3.01354,
-      "change30d": -43.2632
+      "change24h": 10.44217,
+      "change30d": -39.4373
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1335.25,
+      "value": 1437.61,
       "format": "usd",
-      "change24h": -3.75767,
-      "change30d": -40.3886
+      "change24h": 11.75472,
+      "change30d": -36.2767
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03112269,
+      "value": 0.03089065,
       "format": "ratio",
-      "change24h": 0.006337431688703533,
-      "change30d": 5.395680081562555
+      "change24h": 1.7286709979460684,
+      "change30d": 13.342581761615596
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 52.79627752245991,
+      "value": 54.68111763929326,
       "format": "percent",
-      "change24h": 1.4035323283303702,
-      "change30d": -9.991019632907712
+      "change24h": 8.166158923742595,
+      "change30d": -8.53848134498415
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1633280026095.3875,
+      "value": 1702374390682.1943,
       "format": "usd-compact",
-      "change24h": -4.368745571886451,
-      "change30d": -36.83505168295472
+      "change24h": 2.19014070558569,
+      "change30d": -33.10043022188018
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 770968970799.161,
+      "value": 771497047452.0618,
       "format": "usd-compact",
-      "change24h": -5.844710164886809,
-      "change30d": -27.16831406538401
+      "change24h": -6.463925018002261,
+      "change30d": -24.362238430629798
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 608672044072.4326,
+      "value": 596926517070.9615,
       "format": "usd-compact",
-      "change24h": -6.395580380928978,
-      "change30d": -22.286117071672095
+      "change24h": -10.815221641217112,
+      "change30d": -20.09831939052298
     },
     {
       "id": "dxy",
@@ -128,18 +128,18 @@
     {
       "tier": 1,
       "name": "DXY (US Dollar Index)",
-      "value": "104.84",
+      "value": "104.95",
       "trend": "up",
       "status": "headwind",
-      "note": "ICE DXY ~104.84 on December 4 close (pulled back from 21-month intraday high of 105.26 to ~104.80–104.84 after soft November NFP release per FXStreet/TradingEconomics; December 5 is Saturday, so December 4 close is most recent); 4-week trend UP — Nov 5 ~103.0 vs Dec 4 ~104.84 = +1.84pts (+1.8%); DXY remains well above the 100 headwind threshold; status headwind."
+      "note": "ICE DXY ~104.95 on December 4 close per CNBC (104.945; prior close 105.039); December 5–6 weekend, no new quote — December 4 (Friday) is the last trading session; 4-week trend UP — Nov 5 ~103.0 vs Dec 4 ~104.95 = +1.95pts (+1.9%); DXY remains well above the 100 headwind threshold; status headwind."
     },
     {
       "tier": 1,
       "name": "Real Yields (US10Y - CPI)",
-      "value": "2.95%",
+      "value": "2.91%",
       "trend": "up",
       "status": "headwind",
-      "note": "10-year TIPS real yield (DFII10) 2.95% as of December 3, 2026 per FRED (up from 2.91% Dec 2, 2.88% Dec 1, 2.78% Nov 30); December 4–5 data not yet published; 4-week trend UP — Nov 5 ~2.62% vs Dec 3 2.95% = +33bps; well above 2% headwind threshold and still rising; status headwind."
+      "note": "10-year TIPS real yield 2.91% as of December 5, 2026 per Au79 Macro Research (down 3bps on the day from Dec 4 close of 2.92% per StreetStats; Dec 3 FRED DFII10 print was 2.95%); 4-week trend UP — Nov 5 ~2.64% vs Dec 5 2.91% = +27bps; well above 2% headwind threshold; status headwind."
     },
     {
       "tier": 1,
@@ -168,10 +168,10 @@
     {
       "tier": 3,
       "name": "Stablecoin Dominance",
-      "value": "17.5%",
+      "value": "16.5%",
       "trend": "up",
       "status": "neutral",
-      "note": "Stablecoin cap ~$277.4B (DefiLlama, Dec 4; USDT $172.8B, USDC $68.5B); estimated total crypto market cap ~$1.57T as BTC crashed to ~$43,700 (−17% in 24h on Dec 5) from $1.9T on Dec 4; estimated stablecoin dominance ~17.5%; 4-week trend UP — Oct 27 ~11.5% (total ~$2.6T) vs Dec 5 ~17.5% (total ~$1.57T); rising due to total market cap collapse, not simultaneous stablecoin inflows + rising TOTAL; status neutral (headwind requires both conditions simultaneously)."
+      "note": "Stablecoin cap ~$277.4B (DefiLlama, Dec 4; USDT $172.8B, USDC $68.5B); total crypto market cap recovered to approximately $1.68T on Dec 6 (Crypto Briefing) as BTC stabilized near $44,000–$44,500 (Fear & Greed index 9, Extreme Fear) from Dec 5 crash low ~$43,700; estimated stablecoin dominance ~16.5% ($277.4B / $1.68T); 4-week trend UP — Oct 27 ~11.5% (total ~$2.6T) vs Dec 6 ~16.5%; rising due to total market cap collapse, not simultaneous stablecoin inflows + rising TOTAL; status neutral."
     }
   ],
   "upcoming": [
@@ -194,8 +194,8 @@
     "crypto": "CoinGecko",
     "tradfi": "FRED + Stooq",
     "marketsEndpoint": "markets",
-    "indicators": "2026-12-05",
-    "calendar": "2026-12-05"
+    "indicators": "2026-12-06",
+    "calendar": "2026-12-06"
   },
   "degraded": {
     "markets": false,
@@ -205,5 +205,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-06T01:15:38Z"
+  "cachedAtISO": "2026-12-06T15:58:01Z"
 }
