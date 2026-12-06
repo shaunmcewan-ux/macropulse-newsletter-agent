@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:56:38.324Z",
+  "generatedAt": "2026-12-06T01:15:38.880Z",
   "dial": {
     "state": "Risk Off",
     "summary": "BTC extended its crash to ~$43,700 (-17% in 24h) on December 5 with total crypto market cap collapsing to an estimated $1.57T; 10-year TIPS real yields ticked up to 2.95%, DXY holds near 104.84 despite a soft November NFP, and the December 9 FOMC meeting approaches with rate-hike odds elevated — the macro regime remains decisively risk-off with no technical floor yet established in crypto.",
@@ -14,58 +14,58 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 42174,
+      "value": 43117,
       "format": "usd",
-      "change24h": -17.82066,
-      "change30d": -46.1868
+      "change24h": -3.01354,
+      "change30d": -43.2632
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1285.66,
+      "value": 1335.25,
       "format": "usd",
-      "change24h": -17.66335,
-      "change30d": -45.1999
+      "change24h": -3.75767,
+      "change30d": -40.3886
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03035328,
+      "value": 0.03112269,
       "format": "ratio",
-      "change24h": -0.5413178934112532,
-      "change30d": -3.6689241981603615
+      "change24h": 0.006337431688703533,
+      "change30d": 5.395680081562555
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 52.90761142272393,
+      "value": 52.79627752245991,
       "format": "percent",
-      "change24h": -1.2461875067647177,
-      "change30d": -10.19076947002528
+      "change24h": 1.4035323283303702,
+      "change30d": -9.991019632907712
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1593872445599.7993,
+      "value": 1633280026095.3875,
       "format": "usd-compact",
-      "change24h": -16.783627968156313,
-      "change30d": -41.73798567042296
+      "change24h": -4.368745571886451,
+      "change30d": -36.83505168295472
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 750592605507.9906,
+      "value": 770968970799.161,
       "format": "usd-compact",
-      "change24h": -15.570673287319831,
-      "change30d": -32.58293188253414
+      "change24h": -5.844710164886809,
+      "change30d": -27.16831406538401
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 594302015164.5764,
+      "value": 608672044072.4326,
       "format": "usd-compact",
-      "change24h": -14.993325811696126,
-      "change30d": -26.915072738649517
+      "change24h": -6.395580380928978,
+      "change30d": -22.286117071672095
     },
     {
       "id": "dxy",
@@ -205,5 +205,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-05T15:56:38Z"
+  "cachedAtISO": "2026-12-06T01:15:38Z"
 }
