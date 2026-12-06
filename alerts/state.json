@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-06T07:04:59Z",
+  "lastRunISO": "2026-12-06T15:06:12Z",
   "priceAlerts": {
     "btc": { "pct": 15.71, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": 43866 },
     "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
@@ -45,6 +45,7 @@
     "fomc-50bp-off-table-25bp-97pct-dec6-2026": "2026-12-06T07:04:59Z",
     "stanchart-btc-target-60k-quantum-dec5-2026": "2026-12-06T07:04:59Z",
     "btc-etf-1.8b-weekly-outflow-week-dec4-2026": "2026-12-06T07:04:59Z",
-    "btc-bounce-43k-from-41.5k-low-dec6-2026": "2026-12-06T07:04:59Z"
+    "btc-bounce-43k-from-41.5k-low-dec6-2026": "2026-12-06T07:04:59Z",
+    "warsh-trump-conflict-dec-hike-4pct-dec6-2026": "2026-12-06T15:06:12Z"
   }
 }
