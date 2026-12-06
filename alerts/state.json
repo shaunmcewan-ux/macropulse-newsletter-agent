@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-05T20:05:11Z",
+  "lastRunISO": "2026-12-06T07:04:59Z",
   "priceAlerts": {
     "btc": { "pct": 15.71, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": 43866 },
     "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
@@ -12,14 +12,10 @@
     "ism-mfg-pmi-nov-55.4-dec1-2026": "2026-12-01T15:04:59Z",
     "adp-nov-76k-dec2-2026": "2026-12-02T15:04:56Z",
     "ism-services-pmi-nov-55.8-dec3-2026": "2026-12-03T15:03:36Z",
-    "nfp-nov-2026-neg6k-dec4-2026": "2026-12-04T15:05:06Z"
+    "nfp-nov-2026-neg6k-dec4-2026": "2026-12-04T15:05:06Z",
+    "michigan-sentiment-dec-prelim-55.7-dec4-2026": "2026-12-06T07:04:59Z"
   },
   "news": {
-    "usd1-binance-depeg-0.94-nov28-2026": "2026-11-28T15:04:45Z",
-    "btc-etf-578b-nov-monthly-outflows-record-nov28-2026": "2026-11-28T15:04:45Z",
-    "fed-dec9-fomc-blackout-starts-nov28-2026": "2026-11-28T20:04:57Z",
-    "btc-etf-389m-fresh-daily-outflow-nov28-eve-2026": "2026-11-28T20:04:57Z",
-    "btc-nov-20pct-monthly-loss-worst-jun2026": "2026-11-28T20:04:57Z",
     "wlfi-ath-low-justin-sun-fraud-trump-memecoin-atl-nov29-2026": "2026-11-29T20:05:08Z",
     "btc-mining-cost-above-price-miner-capitulation-nov29-2026": "2026-11-29T20:05:08Z",
     "btc-nov-close-23pct-worst-since-jun2022-nov30-2026": "2026-11-30T15:05:36Z",
@@ -45,6 +41,10 @@
     "btc-etf-715m-outflow-dec4-single-day-record-dec5-2026": "2026-12-05T15:04:34Z",
     "fomc-dec8-9-91pct-rate-hike-priced-dec5-2026": "2026-12-05T15:04:34Z",
     "crypto-liquidations-4.34b-dec5-2026": "2026-12-05T20:05:11Z",
-    "btc-nears-40k-41399-reuters-dec5-2026": "2026-12-05T20:05:11Z"
+    "btc-nears-40k-41399-reuters-dec5-2026": "2026-12-05T20:05:11Z",
+    "fomc-50bp-off-table-25bp-97pct-dec6-2026": "2026-12-06T07:04:59Z",
+    "stanchart-btc-target-60k-quantum-dec5-2026": "2026-12-06T07:04:59Z",
+    "btc-etf-1.8b-weekly-outflow-week-dec4-2026": "2026-12-06T07:04:59Z",
+    "btc-bounce-43k-from-41.5k-low-dec6-2026": "2026-12-06T07:04:59Z"
   }
 }

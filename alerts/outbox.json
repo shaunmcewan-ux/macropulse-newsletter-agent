@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-05T20:05:11Z",
+  "ts": "2026-12-06T07:04:59Z",
   "title": "MacroPulse Alert",
-  "priority": "high",
-  "message": "Liquidations hit $4.34B (up $440M since 15:00 run) — entering record single-day territory.\nBTC ~$41,400 (Reuters) — pressing $40K psychological support; flash-low $41,980 at risk.\nFOMC Dec 9-10 rate decision in 4 days with 91%+ hike priced — further vol ahead."
+  "priority": "default",
+  "message": "FOMC Dec 9: 50bp debate over — 25bp hike to 4.00–4.25% at 97%; Warsh presser 14:30 ET\nMichigan Sentiment (Dec prelim) 55.7 vs 51.5 prior — 10-month high; 1yr inflation exp 4.3%→3.5%\nStandard Chartered cuts BTC year-end target to $60K — institutional confidence hit by quantum scare\nBTC ETF outflows week to Dec 4: $1.8B net (record week); BlackRock IBIT ~85% of total\nBTC ~$43K: partial bounce from $41.5K Dec 5 low; $40K support in focus pre-FOMC"
 }
