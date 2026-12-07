@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-07T07:04:29Z",
+  "ts": "2026-12-07T15:05:02Z",
   "title": "MacroPulse Alert",
-  "priority": "high",
-  "message": "BTC +8.9% (24h) → ~$47,886 — quantum FUD fading, bounce extending from $41.5K low\nFOMC opens TOMORROW (Dec 8): 25bp hike to 4.00-4.25% expected, 100% priced by futures\nTrump demands 'giant' rate cuts publicly as Warsh heads into tomorrow's FOMC\nCrypto Fear & Greed 3-9 (Extreme Fear) — lowest readings since FTX crash"
+  "priority": "default",
+  "message": "BTC ETF: $457M inflows today — first positive day in 10+ sessions. BTC holds ~$48,300. FOMC decision Dec 9 (25bp hike 100% priced) + Nov CPI Dec 10."
 }

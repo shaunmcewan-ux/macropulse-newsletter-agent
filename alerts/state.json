@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-07T07:04:29Z",
+  "lastRunISO": "2026-12-07T15:05:02Z",
   "priceAlerts": {
     "btc": { "pct": 8.89, "dir": "up", "ISO": "2026-12-07T07:04:29Z", "value": 47886 },
     "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
@@ -51,6 +51,7 @@
     "quantum-fud-eases-btc-9pct-dec7-2026": "2026-12-07T07:04:29Z",
     "trump-demands-massive-rate-cuts-fomc-eve-dec7-2026": "2026-12-07T07:04:29Z",
     "fomc-opens-dec8-25bp-100pct-priced-dec7-2026": "2026-12-07T07:04:29Z",
-    "fear-greed-3-extreme-fear-ftx-low-dec7-2026": "2026-12-07T07:04:29Z"
+    "fear-greed-3-extreme-fear-ftx-low-dec7-2026": "2026-12-07T07:04:29Z",
+    "btc-etf-inflows-457m-reversal-dec7-2026": "2026-12-07T15:05:02Z"
   }
 }
