@@ -1,7 +1,7 @@
 {
-  "lastRunISO": "2026-12-06T20:05:18Z",
+  "lastRunISO": "2026-12-07T07:04:29Z",
   "priceAlerts": {
-    "btc": { "pct": 15.71, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": 43866 },
+    "btc": { "pct": 8.89, "dir": "up", "ISO": "2026-12-07T07:04:29Z", "value": 47886 },
     "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
     "btcd": { "pct": 2.18, "dir": "up", "ISO": "2026-12-02T15:04:56Z", "value": 57.70 },
     "total": { "pct": 10.8, "dir": "down", "ISO": "2026-12-05T15:04:34Z", "value": 1723000000000 },
@@ -47,6 +47,10 @@
     "warsh-trump-conflict-dec-hike-4pct-dec6-2026": "2026-12-06T15:06:12Z",
     "btc-recovery-46769-14pct-from-low-dec6-2026": "2026-12-06T20:05:18Z",
     "eth-1440-outperforms-btc-dec6-2026": "2026-12-06T20:05:18Z",
-    "fomc-dec8-9-imminent-25bp-95pct-priced-dec6-2026": "2026-12-06T20:05:18Z"
+    "fomc-dec8-9-imminent-25bp-95pct-priced-dec6-2026": "2026-12-06T20:05:18Z",
+    "quantum-fud-eases-btc-9pct-dec7-2026": "2026-12-07T07:04:29Z",
+    "trump-demands-massive-rate-cuts-fomc-eve-dec7-2026": "2026-12-07T07:04:29Z",
+    "fomc-opens-dec8-25bp-100pct-priced-dec7-2026": "2026-12-07T07:04:29Z",
+    "fear-greed-3-extreme-fear-ftx-low-dec7-2026": "2026-12-07T07:04:29Z"
   }
 }
