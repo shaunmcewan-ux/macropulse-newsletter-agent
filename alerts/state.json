@@ -1,25 +1,21 @@
 {
-  "lastRunISO": "2026-12-08T20:03:05Z",
+  "lastRunISO": "2026-12-09T07:06:24Z",
   "priceAlerts": {
     "btc": { "pct": 8.89, "dir": "up", "ISO": "2026-12-07T07:04:29Z", "value": 47886 },
     "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
-    "btcd": { "pct": 2.18, "dir": "up", "ISO": "2026-12-02T15:04:56Z", "value": 57.70 },
+    "btcd": { "pct": 3.27, "dir": "up", "ISO": "2026-12-09T07:06:24Z", "value": 54.46 },
     "total": { "pct": 10.8, "dir": "down", "ISO": "2026-12-05T15:04:34Z", "value": 1723000000000 },
-    "total2": { "pct": 6.83, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 884174592348 },
-    "total3": { "pct": 8.22, "dir": "down", "ISO": "2026-12-02T15:04:56Z", "value": 678812033847 }
+    "total2": { "pct": 6.04, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 798069667970 },
+    "total3": { "pct": 7.27, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 624299454643 },
+    "oil": { "pct": 4.77, "dir": "up", "ISO": "2026-12-09T07:06:24Z", "value": 86.72 }
   },
   "releases": {
-    "ism-mfg-pmi-nov-55.4-dec1-2026": "2026-12-01T15:04:59Z",
     "adp-nov-76k-dec2-2026": "2026-12-02T15:04:56Z",
     "ism-services-pmi-nov-55.8-dec3-2026": "2026-12-03T15:03:36Z",
     "nfp-nov-2026-neg6k-dec4-2026": "2026-12-04T15:05:06Z",
     "michigan-sentiment-dec-prelim-55.7-dec4-2026": "2026-12-06T07:04:59Z"
   },
   "news": {
-    "eth-whale-accum-18600-bitmine-12535-dec1-2026": "2026-12-01T07:05:07Z",
-    "fear-greed-12-extreme-fear-dec1-2026": "2026-12-01T07:05:07Z",
-    "btc-etf-9th-consecutive-outflow-423m-nov30-2026": "2026-12-01T15:04:59Z",
-    "btc-etf-6.2b-nov-final-confirmed-dec1-2026": "2026-12-01T20:07:20Z",
     "anthropic-ai-crypto-scare-faded-btc-rebound-dec1-2026": "2026-12-02T07:04:45Z",
     "btc-etf-10th-outflow-314m-dec2-2026": "2026-12-02T15:04:56Z",
     "alt-cap-dump-total3-8pct-dec2-2026": "2026-12-02T15:04:56Z",
@@ -49,6 +45,7 @@
     "trump-demands-massive-rate-cuts-fomc-eve-dec7-2026": "2026-12-07T07:04:29Z",
     "fomc-opens-dec8-25bp-100pct-priced-dec7-2026": "2026-12-07T07:04:29Z",
     "fear-greed-3-extreme-fear-ftx-low-dec7-2026": "2026-12-07T07:04:29Z",
-    "btc-etf-inflows-457m-reversal-dec7-2026": "2026-12-07T15:05:02Z"
+    "btc-etf-inflows-457m-reversal-dec7-2026": "2026-12-07T15:05:02Z",
+    "gamestop-exits-btc-4710-avg85200-dec8-2026": "2026-12-09T07:06:24Z"
   }
 }
