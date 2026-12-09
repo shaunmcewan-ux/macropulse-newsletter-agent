@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:06:08.936Z",
+  "generatedAt": "2026-12-09T04:19:14.916Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY retreating slightly from 105+ to ~104.7 but still a headwind above 100, and 10-year TIPS real yields anchored at 2.95% keep macro conditions firmly risk-off; BTC has recovered to ~$47,000 from its $43,700 recent low with perp funding rates turning slightly negative—a capitulation signal—but global M2 is now trending down on a 4-week basis and the FOMC decision on December 9 remains the key near-term catalyst with a 25bp hike expected.",
@@ -14,66 +14,66 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 47610,
+      "value": 47367,
       "format": "usd",
-      "change24h": 0.26326,
-      "change30d": -37.1404
+      "change24h": 0.67568,
+      "change30d": -36.9849
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1441.14,
+      "value": 1420.1,
       "format": "usd",
-      "change24h": -1.04486,
-      "change30d": -35.4801
+      "change24h": -1.34636,
+      "change30d": -33.7395
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03024786,
+      "value": 0.02986893,
       "format": "ratio",
-      "change24h": -1.2640187110657735,
-      "change30d": 6.728767101384954
+      "change24h": -2.5337401888196673,
+      "change30d": 6.024871976407471
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 54.39450636426603,
+      "value": 54.45889951303558,
       "format": "percent",
-      "change24h": 2.8383916502606743,
-      "change30d": -7.548787912254041
+      "change24h": 3.270021902111009,
+      "change30d": -7.906758189329005
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1758694763533.5984,
+      "value": 1752416299643.7253,
       "format": "usd-compact",
-      "change24h": -2.40675842021923,
-      "change30d": -32.03037169004212
+      "change24h": -2.4857764671961644,
+      "change30d": -31.14286922586893
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 802061428455.3019,
+      "value": 798069667970.6924,
       "format": "usd-compact",
-      "change24h": -5.526830257082679,
-      "change30d": -24.19390082352368
+      "change24h": -6.0361013326416435,
+      "change30d": -22.67264652598477
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 626373107919.4407,
+      "value": 624299454643.6915,
       "format": "usd-compact",
-      "change24h": -6.741155122745125,
-      "change30d": -19.89689809835627
+      "change24h": -7.269444644200304,
+      "change30d": -18.886728532603392
     },
     {
       "id": "dxy",
       "label": "DXY (US Dollar Index)",
-      "value": 104.744,
+      "value": 104.721,
       "format": "index",
-      "change24h": 0.06591831860520908,
-      "change30d": 3.2021597335803103
+      "change24h": -0.03054805112979721,
+      "change30d": 2.4306506514339365
     },
     {
       "id": "us500",
@@ -102,10 +102,10 @@
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3768.245,
+      "value": 3781.77,
       "format": "usd",
-      "change24h": -0.313088611881231,
-      "change30d": -7.824050292311832
+      "change24h": 0.5975035831062523,
+      "change30d": -7.081589881056214
     }
   ],
   "indicators": [
@@ -176,13 +176,6 @@
   ],
   "upcoming": [
     {
-      "date": "2026-12-09",
-      "title": "FOMC Rate Decision (December 2026)",
-      "category": "Fed",
-      "importance": "high",
-      "note": "Federal Reserve FOMC meeting December 8–9 (underway); rate decision and Summary of Economic Projections (dot plot) released at 2:00 PM ET on December 9, followed by Chair press conference at 2:30 PM ET; final scheduled FOMC meeting of 2026; market pricing near-certain odds for a 25bp hike as the 2-year yield climbs to 4.79% with target rate going in at 3.75%–4.00%; December dot plot will set 2027 rate path expectations; DXY near 104.7 and 10-year TIPS real yield at 2.95% reflect still-tight financial conditions backdrop."
-    },
-    {
       "date": "2026-12-10",
       "title": "CPI (November 2026)",
       "category": "Inflation",
@@ -195,6 +188,13 @@
       "category": "Inflation",
       "importance": "medium",
       "note": "BLS releases November 2026 Producer Price Index at 8:30 AM ET; date confirmed per BLS December 2026 release schedule; core PPI (ex-food, energy, trade) feeds directly into the PCE deflator calculation; together with CPI, sets up February 2027 FOMC meeting inflation expectations."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "US Retail Sales (November 2026)",
+      "category": "Growth",
+      "importance": "medium",
+      "note": "Census Bureau releases November 2026 advance retail sales at 8:30 AM ET; October came in at +0.2% MoM; retail spending feeds into Q4 GDP estimates and gauges consumer resilience in the face of elevated real yields (2.95%); a soft print against the ongoing crypto market stress could reinforce calls for a Fed pause in early 2027."
     }
   ],
   "sources": {
@@ -212,5 +212,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-08T19:06:09Z"
+  "cachedAtISO": "2026-12-09T04:19:14Z"
 }
