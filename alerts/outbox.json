@@ -1,6 +1,1 @@
-{
-  "ts": "2026-12-10T15:04:33Z",
-  "title": "MacroPulse Alert",
-  "priority": "default",
-  "message": "CPI (Nov) 3.7% YoY as expected; core +0.2% MoM — no disinflation alongside hawkish dot plot.\nBTC ETF: $809M net inflows in 3 days (Dec 8-10) — dip-buyers absorbing post-FOMC slide to ~$48k."
-}
+{"ts":"2026-12-10T20:05:05Z","title":"MacroPulse Alert","priority":"high","message":"BTC -6.5% (24h) → $47,170 — post-CPI/Fed double hit, $528M crypto liquidations\nS&P 500 -2.1% → ~7,065 — worst day in 3wks; sticky CPI 3.7% confirms hawkish path\nFOMC: unanimous 12-0 vote, median end-2027 rate 4.6% — more hikes than consensus priced"}
