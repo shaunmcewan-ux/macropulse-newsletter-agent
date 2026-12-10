@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-10T07:07:59Z",
+  "lastRunISO": "2026-12-10T15:04:33Z",
   "priceAlerts": {
     "btc": { "pct": 8.89, "dir": "up", "ISO": "2026-12-07T07:04:29Z", "value": 47886 },
     "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
@@ -11,17 +11,12 @@
     "gold": { "pct": 2.3, "dir": "up", "ISO": "2026-12-10T07:07:59Z", "value": null }
   },
   "releases": {
-    "adp-nov-76k-dec2-2026": "2026-12-02T15:04:56Z",
     "ism-services-pmi-nov-55.8-dec3-2026": "2026-12-03T15:03:36Z",
     "nfp-nov-2026-neg6k-dec4-2026": "2026-12-04T15:05:06Z",
-    "michigan-sentiment-dec-prelim-55.7-dec4-2026": "2026-12-06T07:04:59Z"
+    "michigan-sentiment-dec-prelim-55.7-dec4-2026": "2026-12-06T07:04:59Z",
+    "cpi-nov-2026-3.7pct-dec10": "2026-12-10T15:04:33Z"
   },
   "news": {
-    "anthropic-ai-crypto-scare-faded-btc-rebound-dec1-2026": "2026-12-02T07:04:45Z",
-    "btc-etf-10th-outflow-314m-dec2-2026": "2026-12-02T15:04:56Z",
-    "alt-cap-dump-total3-8pct-dec2-2026": "2026-12-02T15:04:56Z",
-    "us-10yr-yield-breaks-5pct-rate-hike-dec2-2026": "2026-12-02T20:03:48Z",
-    "fear-greed-9-new-low-dec2-2026": "2026-12-02T20:03:48Z",
     "btc-5pct-drop-57k-nfp-caution-dec3-2026": "2026-12-03T07:06:19Z",
     "nsa-cisa-quantum-warning-btc-crash-52k-dec3-2026": "2026-12-03T15:03:36Z",
     "btc-approaches-50k-realized-break-2b-liq-dec3-2026": "2026-12-03T20:05:41Z",
@@ -51,6 +46,7 @@
     "fomc-dec9-2026-25bp-hike-confirmed-4.00-4.25pct": "2026-12-09T20:04:12Z",
     "fomc-dec9-2026-warsh-hawkish-dot-50bp-more-2027": "2026-12-09T20:04:12Z",
     "fomc-dot-plot-8of12-members-3hikes-75bp-2027-dec9": "2026-12-10T07:07:59Z",
-    "gold-post-fomc-up-2.3pct-reversed-35usd-drop-dec9": "2026-12-10T07:07:59Z"
+    "gold-post-fomc-up-2.3pct-reversed-35usd-drop-dec9": "2026-12-10T07:07:59Z",
+    "btc-etf-809m-3day-dec8-10-2026": "2026-12-10T15:04:33Z"
   }
 }
