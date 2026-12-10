@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-09T20:04:12Z",
+  "ts": "2026-12-10T07:07:59Z",
   "title": "MacroPulse Alert",
-  "priority": "high",
-  "message": "FOMC: Warsh-led Fed hikes 25bp → 4.00–4.25% (unanimous 12-0). Dot plot: +50bp more by end-2027. 2nd hike of 2026, defied Trump pressure.\nBTC ~$50k, dipped just below $50k post-decision. 10yr yield eased 4bp to 4.96%."
+  "priority": "default",
+  "message": "Gold +2.3% (24h) post-FOMC close — erased initial $35 drop, 2.3% above 1.5% threshold\nFOMC dot-plot: 8/12 members project 3 hikes in 2027 (~75bp) — more hawkish than 50bp headline\nNov CPI due 08:30 ET today — watch core vs 2.9% consensus; shapes 2027 rate path\nPost-FOMC: BTC -3% to ~$49,400; S&P 500 flat ~7,260; DXY 104.61 (spike reversed)"
 }
