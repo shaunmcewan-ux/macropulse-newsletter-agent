@@ -1,15 +1,15 @@
 {
-  "lastRunISO": "2026-12-11T07:03:53Z",
+  "lastRunISO": "2026-12-11T15:04:41Z",
   "priceAlerts": {
-    "btc": { "pct": 6.5, "dir": "down", "ISO": "2026-12-10T20:05:05Z", "value": 47170 },
+    "btc": { "pct": 3.46, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 46504 },
     "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
     "btcd": { "pct": 3.27, "dir": "up", "ISO": "2026-12-09T07:06:24Z", "value": 54.46 },
     "total": { "pct": 10.8, "dir": "down", "ISO": "2026-12-05T15:04:34Z", "value": 1723000000000 },
     "total2": { "pct": 6.04, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 798069667970 },
     "total3": { "pct": 7.27, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 624299454643 },
-    "us500": { "pct": 2.1, "dir": "down", "ISO": "2026-12-10T20:05:05Z", "value": 7065 },
-    "oil": { "pct": 4.77, "dir": "up", "ISO": "2026-12-09T07:06:24Z", "value": 86.72 },
-    "gold": { "pct": 2.3, "dir": "up", "ISO": "2026-12-10T07:07:59Z", "value": null }
+    "us500": { "pct": 2.91, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 7047 },
+    "oil": { "pct": 5.0, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 78 },
+    "gold": { "pct": 2.1, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 3710 }
   },
   "releases": {
     "nfp-nov-2026-neg6k-dec4-2026": "2026-12-04T15:05:06Z",
@@ -17,8 +17,6 @@
     "cpi-nov-2026-3.7pct-dec10": "2026-12-10T15:04:33Z"
   },
   "news": {
-    "btc-approaches-50k-realized-break-2b-liq-dec3-2026": "2026-12-03T20:05:41Z",
-    "btc-2yr-low-51k-dec4-2026": "2026-12-04T07:04:57Z",
     "btc-crash-44k-dec5-2026-down-15pct": "2026-12-05T07:04:44Z",
     "eth-alts-crash-dec5-2026-down-15pct": "2026-12-05T07:04:44Z",
     "btc-flash-crash-41980-new-2026-low-dec5-2026": "2026-12-05T15:04:34Z",
@@ -48,6 +46,8 @@
     "btc-etf-809m-3day-dec8-10-2026": "2026-12-10T15:04:33Z",
     "fomc-unanimous-12-0-rate-4.6pct-end2027-dec10": "2026-12-10T20:05:05Z",
     "btc-6.5pct-47170-cpi-fed-reaction-528m-liq-dec10": "2026-12-10T20:05:05Z",
-    "sp500-2.1pct-cpi-reaction-dec10": "2026-12-10T20:05:05Z"
+    "sp500-2.1pct-cpi-reaction-dec10": "2026-12-10T20:05:05Z",
+    "wall-street-sp500-2.9pct-dec11-2026-post-fomc": "2026-12-11T15:04:41Z",
+    "oil-down-5pct-dec11-2026-post-fomc": "2026-12-11T15:04:41Z"
   }
 }
