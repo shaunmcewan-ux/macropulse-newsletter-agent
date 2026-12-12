@@ -1,7 +1,7 @@
 {
-  "lastRunISO": "2026-12-12T07:04:04Z",
+  "lastRunISO": "2026-12-12T15:06:51Z",
   "priceAlerts": {
-    "btc": { "pct": 3.46, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 46504 },
+    "btc": { "pct": 5.35, "dir": "up", "ISO": "2026-12-12T15:06:51Z", "value": 48131 },
     "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
     "btcd": { "pct": 3.27, "dir": "up", "ISO": "2026-12-09T07:06:24Z", "value": 54.46 },
     "total": { "pct": 10.8, "dir": "down", "ISO": "2026-12-05T15:04:34Z", "value": 1723000000000 },
@@ -48,6 +48,7 @@
     "btc-6.5pct-47170-cpi-fed-reaction-528m-liq-dec10": "2026-12-10T20:05:05Z",
     "sp500-2.1pct-cpi-reaction-dec10": "2026-12-10T20:05:05Z",
     "wall-street-sp500-2.9pct-dec11-2026-post-fomc": "2026-12-11T15:04:41Z",
-    "oil-down-5pct-dec11-2026-post-fomc": "2026-12-11T15:04:41Z"
+    "oil-down-5pct-dec11-2026-post-fomc": "2026-12-11T15:04:41Z",
+    "btc-recovery-5pct-48131-dec12-2026-sat": "2026-12-12T15:06:51Z"
   }
 }
