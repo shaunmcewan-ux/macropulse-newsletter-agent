@@ -1,10 +1,8 @@
 {
-  "lastRunISO": "2026-12-12T15:06:51Z",
+  "lastRunISO": "2026-12-12T20:05:03Z",
   "priceAlerts": {
     "btc": { "pct": 5.35, "dir": "up", "ISO": "2026-12-12T15:06:51Z", "value": 48131 },
-    "eth": { "pct": 14.82, "dir": "down", "ISO": "2026-12-05T07:04:44Z", "value": null },
     "btcd": { "pct": 3.27, "dir": "up", "ISO": "2026-12-09T07:06:24Z", "value": 54.46 },
-    "total": { "pct": 10.8, "dir": "down", "ISO": "2026-12-05T15:04:34Z", "value": 1723000000000 },
     "total2": { "pct": 6.04, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 798069667970 },
     "total3": { "pct": 7.27, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 624299454643 },
     "us500": { "pct": 2.91, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 7047 },
@@ -12,17 +10,10 @@
     "gold": { "pct": 2.1, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 3710 }
   },
   "releases": {
-    "nfp-nov-2026-neg6k-dec4-2026": "2026-12-04T15:05:06Z",
     "michigan-sentiment-dec-prelim-55.7-dec4-2026": "2026-12-06T07:04:59Z",
     "cpi-nov-2026-3.7pct-dec10": "2026-12-10T15:04:33Z"
   },
   "news": {
-    "btc-crash-44k-dec5-2026-down-15pct": "2026-12-05T07:04:44Z",
-    "eth-alts-crash-dec5-2026-down-15pct": "2026-12-05T07:04:44Z",
-    "btc-flash-crash-41980-new-2026-low-dec5-2026": "2026-12-05T15:04:34Z",
-    "crypto-liquidations-3.9b-dec5-2026": "2026-12-05T15:04:34Z",
-    "btc-etf-715m-outflow-dec4-single-day-record-dec5-2026": "2026-12-05T15:04:34Z",
-    "fomc-dec8-9-91pct-rate-hike-priced-dec5-2026": "2026-12-05T15:04:34Z",
     "crypto-liquidations-4.34b-dec5-2026": "2026-12-05T20:05:11Z",
     "btc-nears-40k-41399-reuters-dec5-2026": "2026-12-05T20:05:11Z",
     "fomc-50bp-off-table-25bp-97pct-dec6-2026": "2026-12-06T07:04:59Z",
