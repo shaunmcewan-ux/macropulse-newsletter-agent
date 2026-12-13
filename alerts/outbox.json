@@ -1,1 +1,6 @@
-{"ts":"2026-12-13T07:04:16Z","title":"MacroPulse Alert","priority":"default","message":""}
+{
+  "ts": "2026-12-13T15:04:22Z",
+  "title": "MacroPulse Alert",
+  "priority": "default",
+  "message": "BTC ETF spot: $571M net inflows this week, snapping a 6-week outflow streak. BTC ~$47,900, holding LTH cost basis ~$47K."
+}
