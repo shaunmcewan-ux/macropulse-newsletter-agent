@@ -1,7 +1,7 @@
 {
-  "lastRunISO": "2026-12-15T15:04:38Z",
+  "lastRunISO": "2026-12-15T20:05:09Z",
   "priceAlerts": {
-    "btc": { "pct": 6.37, "dir": "down", "ISO": "2026-12-15T07:04:32Z", "value": 44300 },
+    "btc": { "pct": 7.4, "dir": "down", "ISO": "2026-12-15T20:05:09Z", "value": 43800 },
     "btcd": { "pct": 3.27, "dir": "up", "ISO": "2026-12-09T07:06:24Z", "value": 54.46 },
     "total2": { "pct": 6.04, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 798069667970 },
     "total3": { "pct": 7.27, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 624299454643 },
@@ -31,6 +31,9 @@
     "sp500-1.15pct-oracle-earnings-tech-selloff-dec14-2026": "2026-12-15T07:04:32Z",
     "btc-333m-liquidations-usd-strength-post-fomc-dec15-2026": "2026-12-15T07:04:32Z",
     "btc-ppi-bounce-43655-45800-dec15-2026": "2026-12-15T15:04:38Z",
-    "dxy-21month-high-105.9-dec15-2026": "2026-12-15T15:04:38Z"
+    "dxy-21month-high-105.9-dec15-2026": "2026-12-15T15:04:38Z",
+    "btc-below-44k-after-ppi-bounce-575m-liq-dec15-2026": "2026-12-15T20:05:09Z",
+    "btc-etf-527m-outflows-3sessions-dec15-2026": "2026-12-15T20:05:09Z",
+    "occ-genius-act-stablecoin-licensing-dec15-2026": "2026-12-15T20:05:09Z"
   }
 }

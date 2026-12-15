@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-15T15:04:38Z",
+  "ts": "2026-12-15T20:05:09Z",
   "title": "MacroPulse Alert",
-  "priority": "default",
-  "message": "PPI (Nov): core +0.4% MoM vs +0.2% est — services sticky, reinforces Fed hawkish stance\nBTC bounced $43,655 → ~$45,800 post-PPI (+3.1%); 24h still negative\nDXY at 21-month high 105.9 — dollar strength persisting post-FOMC hike"
+  "priority": "high",
+  "message": "BTC back below $44K after PPI bounce, ~-7% (24h) — $575M liquidations (Bloomberg, Dec 15)\nBTC spot ETFs: $527M net outflows over 3 consecutive sessions\nOCC begins accepting stablecoin issuer licence applications under GENIUS Act\nECB + BOE rate decisions Thursday 17 Dec"
 }
