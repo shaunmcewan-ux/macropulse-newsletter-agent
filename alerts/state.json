@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-15T07:04:32Z",
+  "lastRunISO": "2026-12-15T15:04:38Z",
   "priceAlerts": {
     "btc": { "pct": 6.37, "dir": "down", "ISO": "2026-12-15T07:04:32Z", "value": 44300 },
     "btcd": { "pct": 3.27, "dir": "up", "ISO": "2026-12-09T07:06:24Z", "value": 54.46 },
@@ -10,7 +10,8 @@
     "gold": { "pct": 2.1, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 3710 }
   },
   "releases": {
-    "cpi-nov-2026-3.7pct-dec10": "2026-12-10T15:04:33Z"
+    "cpi-nov-2026-3.7pct-dec10": "2026-12-10T15:04:33Z",
+    "ppi-nov-2026-core-0.4pct-dec15": "2026-12-15T15:04:38Z"
   },
   "news": {
     "gamestop-exits-btc-4710-avg85200-dec8-2026": "2026-12-09T07:06:24Z",
@@ -28,6 +29,8 @@
     "btc-etf-571m-weekly-inflow-6wk-streak-ends-dec13-2026": "2026-12-13T15:04:22Z",
     "btc-6.37pct-down-44300-extreme-fear-5-dec15-2026": "2026-12-15T07:04:32Z",
     "sp500-1.15pct-oracle-earnings-tech-selloff-dec14-2026": "2026-12-15T07:04:32Z",
-    "btc-333m-liquidations-usd-strength-post-fomc-dec15-2026": "2026-12-15T07:04:32Z"
+    "btc-333m-liquidations-usd-strength-post-fomc-dec15-2026": "2026-12-15T07:04:32Z",
+    "btc-ppi-bounce-43655-45800-dec15-2026": "2026-12-15T15:04:38Z",
+    "dxy-21month-high-105.9-dec15-2026": "2026-12-15T15:04:38Z"
   }
 }

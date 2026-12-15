@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-15T07:04:32Z",
+  "ts": "2026-12-15T15:04:38Z",
   "title": "MacroPulse Alert",
-  "priority": "high",
-  "message": "BTC -6.37% (24h) → ~$44,300 | Fear & Greed Index: 5 (Extreme Fear)\nS&P 500 -1.15% Mon Dec 14 → 6,984 — Oracle earnings miss triggers tech sell-off; worst Dec start since 2018\n$333.7M in BTC liquidations in 24h as USD strengthens post-FOMC"
+  "priority": "default",
+  "message": "PPI (Nov): core +0.4% MoM vs +0.2% est — services sticky, reinforces Fed hawkish stance\nBTC bounced $43,655 → ~$45,800 post-PPI (+3.1%); 24h still negative\nDXY at 21-month high 105.9 — dollar strength persisting post-FOMC hike"
 }
