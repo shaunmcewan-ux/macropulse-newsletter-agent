@@ -1,5 +1,5 @@
 {
-  "lastRunISO": "2026-12-16T15:10:07Z",
+  "lastRunISO": "2026-12-16T20:11:46Z",
   "priceAlerts": {
     "btc": { "pct": 4.2, "dir": "down", "ISO": "2026-12-16T15:10:07Z", "value": 43647 },
     "us500": { "pct": 2.91, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 7047 },
@@ -31,6 +31,6 @@
     "btc-below-44k-after-ppi-bounce-575m-liq-dec15-2026": "2026-12-15T20:05:09Z",
     "btc-etf-527m-outflows-3sessions-dec15-2026": "2026-12-15T20:05:09Z",
     "occ-genius-act-stablecoin-licensing-dec15-2026": "2026-12-15T20:05:09Z",
-    "btc-etf-4th-consecutive-outflow-251m-dec15-2026": "2026-12-16T15:10:07Z"
+    "btc-etf-4th-consecutive-outflow-251m-dec16": "2026-12-16T15:10:07Z"
   }
 }
