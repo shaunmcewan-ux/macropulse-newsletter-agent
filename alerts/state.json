@@ -1,10 +1,7 @@
 {
-  "lastRunISO": "2026-12-15T20:05:09Z",
+  "lastRunISO": "2026-12-16T07:10:45Z",
   "priceAlerts": {
     "btc": { "pct": 7.4, "dir": "down", "ISO": "2026-12-15T20:05:09Z", "value": 43800 },
-    "btcd": { "pct": 3.27, "dir": "up", "ISO": "2026-12-09T07:06:24Z", "value": 54.46 },
-    "total2": { "pct": 6.04, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 798069667970 },
-    "total3": { "pct": 7.27, "dir": "down", "ISO": "2026-12-09T07:06:24Z", "value": 624299454643 },
     "us500": { "pct": 2.91, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 7047 },
     "oil": { "pct": 5.0, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 78 },
     "gold": { "pct": 2.1, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 3710 }
@@ -14,7 +11,6 @@
     "ppi-nov-2026-core-0.4pct-dec15": "2026-12-15T15:04:38Z"
   },
   "news": {
-    "gamestop-exits-btc-4710-avg85200-dec8-2026": "2026-12-09T07:06:24Z",
     "fomc-dec9-2026-25bp-hike-confirmed-4.00-4.25pct": "2026-12-09T20:04:12Z",
     "fomc-dec9-2026-warsh-hawkish-dot-50bp-more-2027": "2026-12-09T20:04:12Z",
     "fomc-dot-plot-8of12-members-3hikes-75bp-2027-dec9": "2026-12-10T07:07:59Z",
