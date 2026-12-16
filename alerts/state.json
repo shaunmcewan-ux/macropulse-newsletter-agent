@@ -1,10 +1,10 @@
 {
-  "lastRunISO": "2026-12-16T07:10:45Z",
+  "lastRunISO": "2026-12-16T15:10:07Z",
   "priceAlerts": {
-    "btc": { "pct": 7.4, "dir": "down", "ISO": "2026-12-15T20:05:09Z", "value": 43800 },
+    "btc": { "pct": 4.2, "dir": "down", "ISO": "2026-12-16T15:10:07Z", "value": 43647 },
     "us500": { "pct": 2.91, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 7047 },
     "oil": { "pct": 5.0, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 78 },
-    "gold": { "pct": 2.1, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 3710 }
+    "gold": { "pct": 1.8, "dir": "down", "ISO": "2026-12-16T15:10:07Z", "value": 3637 }
   },
   "releases": {
     "cpi-nov-2026-3.7pct-dec10": "2026-12-10T15:04:33Z",
@@ -30,6 +30,7 @@
     "dxy-21month-high-105.9-dec15-2026": "2026-12-15T15:04:38Z",
     "btc-below-44k-after-ppi-bounce-575m-liq-dec15-2026": "2026-12-15T20:05:09Z",
     "btc-etf-527m-outflows-3sessions-dec15-2026": "2026-12-15T20:05:09Z",
-    "occ-genius-act-stablecoin-licensing-dec15-2026": "2026-12-15T20:05:09Z"
+    "occ-genius-act-stablecoin-licensing-dec15-2026": "2026-12-15T20:05:09Z",
+    "btc-etf-4th-consecutive-outflow-251m-dec15-2026": "2026-12-16T15:10:07Z"
   }
 }
