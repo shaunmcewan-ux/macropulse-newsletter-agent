@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:36:49.289Z",
+  "generatedAt": "2026-12-17T01:05:39.300Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY hit a fresh 21-month intraday high of 106.11 on December 15 and trades near 105.93 on December 16, while 10-year TIPS real yields remain anchored at 2.79% — both primary macro headwinds persist unchanged. Total crypto market cap compressed to ~$1.82T (from $2.12T on December 3), confirming Risk Off as ECB, BoE, and BoJ rate decisions on December 17–18 loom with hikes widely expected.",
@@ -14,66 +14,66 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 42834,
+      "value": 44608,
       "format": "usd",
-      "change24h": -4.42176,
-      "change30d": -33.579
+      "change24h": 0.40542,
+      "change30d": -31.6309
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1311.98,
+      "value": 1376.39,
       "format": "usd",
-      "change24h": -5.31575,
-      "change30d": -27.9772
+      "change24h": -0.67439,
+      "change30d": -24.7642
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03056889,
+      "value": 0.03105287,
       "format": "ratio",
-      "change24h": -0.9553097787516469,
-      "change30d": 5.650855547515101
+      "change24h": -0.6456842833341786,
+      "change30d": 11.436508703256703
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 52.93018392127752,
+      "value": 53.297969608629025,
       "format": "percent",
-      "change24h": 1.8672795802025632,
-      "change30d": -8.941777280083283
+      "change24h": 3.3862912418204605,
+      "change30d": -8.224467704758002
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1630358682110.674,
+      "value": 1669474904310.5332,
       "format": "usd-compact",
-      "change24h": -6.133293836794286,
-      "change30d": -27.991311799196932
+      "change24h": -2.8832364581569387,
+      "change30d": -25.0380149730531
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 767406833092.978,
+      "value": 779678677187.4167,
       "format": "usd-compact",
-      "change24h": -8.024795891640236,
-      "change30d": -18.378634434866207
+      "change24h": -6.447555981241123,
+      "change30d": -15.8291264627427
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 606775820825.7014,
+      "value": 612724677688.5925,
       "format": "usd-compact",
-      "change24h": -8.722988200468894,
-      "change30d": -14.954719654132104
+      "change24h": -7.940937604337854,
+      "change30d": -12.942259611624385
     },
     {
       "id": "dxy",
       "label": "DXY (US Dollar Index)",
-      "value": 106.588,
+      "value": 106.515,
       "format": "index",
-      "change24h": 0.7362322675764787,
-      "change30d": 3.0722070185956936
+      "change24h": -0.0666128759874636,
+      "change30d": 2.812714162990706
     },
     {
       "id": "us500",
@@ -94,18 +94,18 @@
     {
       "id": "oil",
       "label": "Oil (WTI)",
-      "value": 84.21,
+      "value": 77.73,
       "format": "usd",
-      "change24h": 0.7537688442211001,
-      "change30d": -10.766133305075778
+      "change24h": -1.8436671296880842,
+      "change30d": -15.474119182253144
     },
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3622.14,
+      "value": 3664.94,
       "format": "usd",
-      "change24h": -2.2026503083386415,
-      "change30d": -6.631437851214111
+      "change24h": 0.19492537884690864,
+      "change30d": -4.945015043054255
     }
   ],
   "indicators": [
@@ -176,20 +176,6 @@
   ],
   "upcoming": [
     {
-      "date": "2026-12-17",
-      "title": "ECB Rate Decision (December 2026)",
-      "category": "Central Bank",
-      "importance": "high",
-      "note": "ECB Governing Council decision at 14:15 CET on December 17 (Wednesday); quarterly projection meeting with updated staff macroeconomic projections; deposit rate currently 2.50%; markets pricing ~92% probability of a 25bp hike to 2.75%; decision will set EUR/USD tone into year-end against a backdrop of DXY near 105.93 and Fed holding at 4.00-4.25%."
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Bank of England MPC Rate Decision (December 2026)",
-      "category": "Central Bank",
-      "importance": "high",
-      "note": "Bank of England MPC decision at 12:00 UTC on December 17 (Wednesday); Bank Rate currently 4.00% (hiked from 3.75% on November 5, 2026, vote 8-1); 34 of 60 economists in a Reuters poll expect a hike to 4.25%; market pricing near 94% probability of a 25bp move; final BoE decision of 2026; GBP reaction and cross-currency dynamics against DXY ~105.93 are key watches into year-end."
-    },
-    {
       "date": "2026-12-18",
       "title": "Bank of Japan Rate Decision (December 2026)",
       "category": "Central Bank",
@@ -226,5 +212,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-16T17:36:49Z"
+  "cachedAtISO": "2026-12-17T01:05:39Z"
 }
