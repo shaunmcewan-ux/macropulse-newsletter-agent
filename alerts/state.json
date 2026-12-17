@@ -1,17 +1,15 @@
 {
-  "lastRunISO": "2026-12-17T07:09:36Z",
+  "lastRunISO": "2026-12-17T15:09:31Z",
   "priceAlerts": {
-    "btc": { "pct": 4.2, "dir": "down", "ISO": "2026-12-16T15:10:07Z", "value": 43647 },
+    "btc": { "pct": 3.6, "dir": "up", "ISO": "2026-12-17T15:09:31Z", "value": 44796 },
     "us500": { "pct": 2.91, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 7047 },
     "oil": { "pct": 5.0, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 78 },
     "gold": { "pct": 1.8, "dir": "down", "ISO": "2026-12-16T15:10:07Z", "value": 3637 }
   },
   "releases": {
-    "cpi-nov-2026-3.7pct-dec10": "2026-12-10T15:04:33Z",
     "ppi-nov-2026-core-0.4pct-dec15": "2026-12-15T15:04:38Z"
   },
   "news": {
-    "btc-etf-809m-3day-dec8-10-2026": "2026-12-10T15:04:33Z",
     "fomc-unanimous-12-0-rate-4.6pct-end2027-dec10": "2026-12-10T20:05:05Z",
     "btc-6.5pct-47170-cpi-fed-reaction-528m-liq-dec10": "2026-12-10T20:05:05Z",
     "sp500-2.1pct-cpi-reaction-dec10": "2026-12-10T20:05:05Z",
@@ -30,6 +28,7 @@
     "btc-etf-4th-consecutive-outflow-251m-dec16": "2026-12-16T15:10:07Z",
     "ecb-dec17-2026-25bp-hike-expected-lagarde-last": "2026-12-17T07:09:36Z",
     "btc-etf-5th-day-outflows-1bn-cumulative-dec17-2026": "2026-12-17T07:09:36Z",
-    "btc-fear-greed-8-extreme-fear-dec17-2026": "2026-12-17T07:09:36Z"
+    "btc-fear-greed-8-extreme-fear-dec17-2026": "2026-12-17T07:09:36Z",
+    "ecb-dec17-2026-25bp-confirmed-2.75pct": "2026-12-17T15:09:31Z"
   }
 }
