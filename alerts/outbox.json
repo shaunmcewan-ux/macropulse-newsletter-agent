@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-17T15:09:31Z",
+  "ts": "2026-12-17T20:09:33Z",
   "title": "MacroPulse Alert",
-  "priority": "high",
-  "message": "ECB +25bp confirmed → deposit rate 2.75% (3rd hike of 2026); energy-driven inflation cited; no pre-commitment to further moves.\nBTC +3.6% (24h) → ~$44,796, bouncing from $42.5K extreme-fear low; daily downtrend holds (EMA20 $50.5K); 5-day ETF outflow streak ongoing."
+  "priority": "default",
+  "message": ""
 }
