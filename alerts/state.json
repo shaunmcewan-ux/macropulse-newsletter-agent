@@ -1,10 +1,30 @@
 {
-  "lastRunISO": "2026-12-17T20:09:33Z",
+  "lastRunISO": "2026-12-18T07:08:26Z",
   "priceAlerts": {
-    "btc": { "pct": 3.6, "dir": "up", "ISO": "2026-12-17T15:09:31Z", "value": 44796 },
-    "us500": { "pct": 2.91, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 7047 },
-    "oil": { "pct": 5.0, "dir": "down", "ISO": "2026-12-11T15:04:41Z", "value": 78 },
-    "gold": { "pct": 1.8, "dir": "down", "ISO": "2026-12-16T15:10:07Z", "value": 3637 }
+    "btc": {
+      "pct": 3.6,
+      "dir": "up",
+      "ISO": "2026-12-17T15:09:31Z",
+      "value": 44796
+    },
+    "us500": {
+      "pct": 2.91,
+      "dir": "down",
+      "ISO": "2026-12-11T15:04:41Z",
+      "value": 7047
+    },
+    "oil": {
+      "pct": 5.0,
+      "dir": "down",
+      "ISO": "2026-12-11T15:04:41Z",
+      "value": 78
+    },
+    "gold": {
+      "pct": 1.8,
+      "dir": "down",
+      "ISO": "2026-12-16T15:10:07Z",
+      "value": 3637
+    }
   },
   "releases": {
     "ppi-nov-2026-core-0.4pct-dec15": "2026-12-15T15:04:38Z"
