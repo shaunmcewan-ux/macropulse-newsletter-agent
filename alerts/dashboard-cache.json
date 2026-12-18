@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:16:48.020Z",
+  "generatedAt": "2026-12-18T23:05:57.760Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY extended to a fresh 21-month high of 106.57 on December 16 as ECB, BoE, and BoJ rate decisions on December 17-18 add simultaneous central bank tightening pressure; total crypto market cap declined further to ~$1.69T (from $1.82T on Dec 14) while stablecoin dominance rose to ~16.5%, confirming sustained risk-off positioning with real yields holding at 2.79% — no catalyst yet for rotation.",
@@ -14,66 +14,66 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 45742,
+      "value": 45667,
       "format": "usd",
-      "change24h": -0.96696,
-      "change30d": -27.4685
+      "change24h": 0.30188,
+      "change30d": -26.6094
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1497.65,
+      "value": 1517.6,
       "format": "usd",
-      "change24h": 0.49868,
-      "change30d": -15.1608
+      "change24h": 3.44334,
+      "change30d": -13.7816
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03273906,
+      "value": 0.03319846,
       "format": "ratio",
-      "change24h": 1.3482795358037123,
-      "change30d": 18.895976953905386
+      "change24h": 2.978848360654931,
+      "change30d": 20.458103965505796
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 53.174001163461384,
+      "value": 53.0046898181759,
       "format": "percent",
-      "change24h": 2.3657253673062817,
-      "change30d": -8.250683434263085
+      "change24h": 2.9944245229613697,
+      "change30d": -8.517000134454626
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1728370351777.8833,
+      "value": 1727357893225.331,
       "format": "usd-compact",
-      "change24h": -3.249462019998205,
-      "change30d": -23.096859577335774
+      "change24h": -2.5689492758624963,
+      "change30d": -23.09434251155468
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 809326680814.5901,
+      "value": 811777199871.4663,
       "format": "usd-compact",
-      "change24h": -5.733426721883259,
-      "change30d": -13.712269615401107
+      "change24h": -5.6865167612476615,
+      "change30d": -13.400175166458565
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 626168558564.7926,
+      "value": 626784085317.768,
       "format": "usd-compact",
-      "change24h": -7.469258826911209,
-      "change30d": -12.330192388309031
+      "change24h": -8.127615038375826,
+      "change30d": -12.25837395174222
     },
     {
       "id": "dxy",
       "label": "DXY (US Dollar Index)",
-      "value": 106.296,
+      "value": 106.441,
       "format": "index",
-      "change24h": 0.25181789887673195,
-      "change30d": 2.538972063590065
+      "change24h": 0.38857293759255124,
+      "change30d": 2.6788470442969605
     },
     {
       "id": "us500",
@@ -102,10 +102,10 @@
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3655.12,
+      "value": 3657.6,
       "format": "usd",
-      "change24h": -1.046892216395628,
-      "change30d": -5.036412338885467
+      "change24h": -0.97975250352619,
+      "change30d": -4.971979516597944
     }
   ],
   "indicators": [
@@ -205,5 +205,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-18T19:16:48Z"
+  "cachedAtISO": "2026-12-18T23:05:57Z"
 }
