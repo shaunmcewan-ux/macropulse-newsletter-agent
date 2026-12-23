@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:23:06.731Z",
+  "generatedAt": "2026-12-23T20:12:56.988Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY extended to a fresh 21-month high of 106.57 on December 16 as ECB, BoE, and BoJ rate decisions on December 17-18 add simultaneous central bank tightening pressure; total crypto market cap declined further to ~$1.69T (from $1.82T on Dec 14) while stablecoin dominance rose to ~16.5%, confirming sustained risk-off positioning with real yields holding at 2.79% — no catalyst yet for rotation.",
@@ -14,66 +14,66 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 46763,
+      "value": 47063,
       "format": "usd",
-      "change24h": 3.33468,
-      "change30d": -23.5185
+      "change24h": 3.46805,
+      "change30d": -23.3105
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1505.51,
+      "value": 1515.62,
       "format": "usd",
-      "change24h": 2.342,
-      "change30d": -12.3868
+      "change24h": 2.30408,
+      "change30d": -12.9697
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03211443,
+      "value": 0.03218113,
       "format": "ratio",
-      "change24h": -1.1963231525000415,
-      "change30d": 12.255323335045025
+      "change24h": -1.180245263206743,
+      "change30d": 12.928994340981431
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 53.7994284224798,
+      "value": 53.80605435656827,
       "format": "percent",
-      "change24h": 3.6118614715299646,
-      "change30d": -6.739632007370161
+      "change24h": 3.7459753899056647,
+      "change30d": -6.799694875267464
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1742350343402.1687,
+      "value": 1761158513089.1128,
       "format": "usd-compact",
-      "change24h": -0.35290503069517803,
-      "change30d": -17.954424424956578
+      "change24h": -0.25508015025267045,
+      "change30d": -17.424987466289558
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 804975817534.688,
+      "value": 813548606231.0553,
       "format": "usd-compact",
-      "change24h": -4.272095306501578,
-      "change30d": -9.884132320153121
+      "change24h": -4.276443025480176,
+      "change30d": -9.230193805452501
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 621514113594.0652,
+      "value": 628209086778.4047,
       "format": "usd-compact",
-      "change24h": -6.059542963816573,
-      "change30d": -9.042757521243765
+      "change24h": -6.067531845637628,
+      "change30d": -8.337269534898674
     },
     {
       "id": "dxy",
       "label": "DXY (US Dollar Index)",
-      "value": 106.429,
+      "value": 106.364,
       "format": "index",
-      "change24h": 0.286454652532393,
-      "change30d": 2.493258859784282
+      "change24h": 0.22520612485277203,
+      "change30d": 2.4306625577812024
     },
     {
       "id": "us500",
@@ -86,26 +86,26 @@
     {
       "id": "ftse",
       "label": "FTSE 100",
-      "value": 10916.47,
+      "value": 10907.43,
       "format": "index",
-      "change24h": 1.0566238950300484,
-      "change30d": 5.514938284731147
+      "change24h": 0.9729382457303226,
+      "change30d": 5.4275606762099065
     },
     {
       "id": "oil",
       "label": "Oil (WTI)",
-      "value": 77.73,
+      "value": 86.64,
       "format": "usd",
-      "change24h": -1.8436671296880842,
-      "change30d": -15.474119182253144
+      "change24h": 2.5689593938676474,
+      "change30d": -1.0845986984815652
     },
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3580.965,
+      "value": 3611.181,
       "format": "usd",
-      "change24h": -0.4991761440205753,
-      "change30d": 1.392066368424032
+      "change24h": 0.34040673200090593,
+      "change30d": 2.2476074522906124
     }
   ],
   "indicators": [
@@ -198,5 +198,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-23T14:23:06Z"
+  "cachedAtISO": "2026-12-23T20:12:57Z"
 }
