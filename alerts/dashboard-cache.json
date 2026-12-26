@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:11:26.352Z",
+  "generatedAt": "2026-12-26T13:45:06.880Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY extended to a fresh 21-month high of 106.57 on December 16 as ECB, BoE, and BoJ rate decisions on December 17-18 add simultaneous central bank tightening pressure; total crypto market cap declined further to ~$1.69T (from $1.82T on Dec 14) while stablecoin dominance rose to ~16.5%, confirming sustained risk-off positioning with real yields holding at 2.79% — no catalyst yet for rotation.",
@@ -14,58 +14,58 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 49430,
+      "value": 49277,
       "format": "usd",
-      "change24h": 2.37879,
-      "change30d": -17.2104
+      "change24h": -0.58517,
+      "change30d": -18.8405
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1576.2,
+      "value": 1574.63,
       "format": "usd",
-      "change24h": 2.98304,
-      "change30d": -6.2041
+      "change24h": -0.55989,
+      "change30d": -7.437
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03187545,
+      "value": 0.0319032,
       "format": "ratio",
-      "change24h": 0.6793605812333382,
-      "change30d": 14.348811267401922
+      "change24h": -0.31492576972077846,
+      "change30d": 13.131546393947383
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 54.43668954230604,
+      "value": 55.31400707042804,
       "format": "percent",
-      "change24h": 3.4229108287298082,
-      "change30d": -5.34430108748111
+      "change24h": 5.524517812228491,
+      "change30d": -5.468728771975684
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1826705304054.9426,
+      "value": 1789220571362.964,
       "format": "usd-compact",
-      "change24h": -1.009564341559559,
-      "change30d": -12.609827816250107
+      "change24h": -5.853490677133131,
+      "change30d": -13.609835581959858
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 832307408833.716,
+      "value": 799530978013.7012,
       "format": "usd-compact",
-      "change24h": -4.777682574340027,
-      "change30d": -5.86217702372396
+      "change24h": -11.607322321271528,
+      "change30d": -6.770424754377455
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 639615621308.6548,
+      "value": 607277252697.4065,
       "format": "usd-compact",
-      "change24h": -6.895084723849119,
-      "change30d": -5.801495775090901
+      "change24h": -14.621528128847206,
+      "change30d": -6.767336575731697
     },
     {
       "id": "dxy",
@@ -102,10 +102,10 @@
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3636.506,
+      "value": 3636.586,
       "format": "usd",
-      "change24h": 0.3032952605288536,
-      "change30d": 0.05491799444765979
+      "change24h": 0.3055018466367371,
+      "change30d": 0.057119116469608475
     }
   ],
   "indicators": [
@@ -128,10 +128,10 @@
     {
       "tier": 1,
       "name": "DXY (US Dollar Index)",
-      "value": "106.11",
+      "value": "106.35",
       "trend": "up",
       "status": "headwind",
-      "note": "ICE DXY ~106.11 on December 22, 2026 (Xinhua, intraday), slightly off the ~106.5 high of mid-December; 4-week trend UP (Nov 15 ~103.5 -> ~106.1 = +2.5%); well above the 100 headwind threshold; status headwind."
+      "note": "ICE DXY ~106.35 on December 23, 2026 (Babypips; Dec 24 level not published), near the 21-month high of 106.65 set December 16; 4-week trend UP (~103.5 mid-Nov -> ~106.35 = +2.8%); well above the 100 headwind threshold; status headwind."
     },
     {
       "tier": 1,
@@ -187,8 +187,8 @@
     "crypto": "CoinGecko",
     "tradfi": "FRED + Stooq",
     "marketsEndpoint": "markets",
-    "indicators": "2026-12-24",
-    "calendar": "2026-12-24"
+    "indicators": "2026-12-26",
+    "calendar": "2026-12-26"
   },
   "degraded": {
     "markets": false,
@@ -198,5 +198,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-25T20:11:26Z"
+  "cachedAtISO": "2026-12-26T13:45:06Z"
 }
