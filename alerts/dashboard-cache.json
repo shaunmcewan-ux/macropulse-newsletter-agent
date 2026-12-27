@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:01:12.333Z",
+  "generatedAt": "2026-12-27T13:59:53.443Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY extended to a fresh 21-month high of 106.57 on December 16 as ECB, BoE, and BoJ rate decisions on December 17-18 add simultaneous central bank tightening pressure; total crypto market cap declined further to ~$1.69T (from $1.82T on Dec 14) while stablecoin dominance rose to ~16.5%, confirming sustained risk-off positioning with real yields holding at 2.79% — no catalyst yet for rotation.",
@@ -14,58 +14,58 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 49219,
+      "value": 49574,
       "format": "usd",
-      "change24h": -1.42661,
-      "change30d": -18.9996
+      "change24h": 0.31549,
+      "change30d": -19.2231
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1574.77,
+      "value": 1585.62,
       "format": "usd",
-      "change24h": -0.90523,
-      "change30d": -7.5664
+      "change24h": 0.52791,
+      "change30d": -7.5854
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03199404,
+      "value": 0.03200443,
       "format": "ratio",
-      "change24h": 0.42038655597379854,
-      "change30d": 13.154563149462852
+      "change24h": 0.10182771183025956,
+      "change30d": 15.872519505230942
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 55.306822951666156,
+      "value": 55.41964658787701,
       "format": "percent",
-      "change24h": 4.042282777768658,
-      "change30d": -5.509883654715739
+      "change24h": 4.496714909793753,
+      "change30d": -5.404595453968171
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1790643494050.0842,
+      "value": 1798911518132.6006,
       "format": "usd-compact",
-      "change24h": -5.256413673131377,
-      "change30d": -13.609885317395692
+      "change24h": -3.946942172635877,
+      "change30d": -13.377412492281646
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 800295467100.2754,
+      "value": 801961112354.9003,
       "format": "usd-compact",
-      "change24h": -9.603998844989727,
-      "change30d": -6.719008515324301
+      "change24h": -8.831569978981443,
+      "change30d": -6.577226874609326
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 607737995520.9502,
+      "value": 608101806898.2198,
       "format": "usd-compact",
-      "change24h": -12.052906336764066,
-      "change30d": -6.738585021106909
+      "change24h": -11.474586591057466,
+      "change30d": -6.759088283825323
     },
     {
       "id": "dxy",
@@ -128,10 +128,10 @@
     {
       "tier": 1,
       "name": "DXY (US Dollar Index)",
-      "value": "106.35",
+      "value": "106.13",
       "trend": "up",
       "status": "headwind",
-      "note": "ICE DXY ~106.35 on December 23, 2026 (Babypips; Dec 24 level not published), near the 21-month high of 106.65 set December 16; 4-week trend UP (~103.5 mid-Nov -> ~106.35 = +2.8%); well above the 100 headwind threshold; status headwind."
+      "note": "ICE DXY closed ~106.13 on December 24, 2026 (-0.21% on the day per Kitco; Dec 26 close not published), just below the 21-month high of ~106.6 set December 16; 4-week trend UP (~103.5 mid-Nov -> ~106.13 = +2.5%); well above the 100 headwind threshold; status headwind."
     },
     {
       "tier": 1,
@@ -187,8 +187,8 @@
     "crypto": "CoinGecko",
     "tradfi": "FRED + Stooq",
     "marketsEndpoint": "markets",
-    "indicators": "2026-12-26",
-    "calendar": "2026-12-26"
+    "indicators": "2026-12-27",
+    "calendar": "2026-12-27"
   },
   "degraded": {
     "markets": false,
@@ -198,5 +198,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-26T23:01:12Z"
+  "cachedAtISO": "2026-12-27T13:59:53Z"
 }
