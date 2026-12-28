@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:16:40.470Z",
+  "generatedAt": "2026-12-28T17:16:40.874Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY extended to a fresh 21-month high of 106.57 on December 16 as ECB, BoE, and BoJ rate decisions on December 17-18 add simultaneous central bank tightening pressure; total crypto market cap declined further to ~$1.69T (from $1.82T on Dec 14) while stablecoin dominance rose to ~16.5%, confirming sustained risk-off positioning with real yields holding at 2.79% — no catalyst yet for rotation.",
@@ -14,66 +14,66 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 49192,
+      "value": 48581,
       "format": "usd",
-      "change24h": -0.13066,
-      "change30d": -17.0789
+      "change24h": -2.60933,
+      "change30d": -18.304
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1575.74,
+      "value": 1544.79,
       "format": "usd",
-      "change24h": 0.07542,
-      "change30d": -4.5981
+      "change24h": -3.11764,
+      "change30d": -6.4079
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03203589,
+      "value": 0.03183079,
       "format": "ratio",
-      "change24h": 0.0855809124493222,
-      "change30d": 14.913773683439025
+      "change24h": -0.45352568361290807,
+      "change30d": 13.089693752167072
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 55.38190204964991,
+      "value": 54.42922756930512,
       "format": "percent",
-      "change24h": 2.5780699932858697,
-      "change30d": -5.519528513245153
+      "change24h": 0.929029696208139,
+      "change30d": -5.178532802138989
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1784838694323.1245,
+      "value": 1793138970744.613,
       "format": "usd-compact",
-      "change24h": -2.6406521330174964,
-      "change30d": -14.063241012391165
+      "change24h": -3.504898151558301,
+      "change30d": -14.329071008023627
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 796361076888.8413,
+      "value": 817147279724.1321,
       "format": "usd-compact",
-      "change24h": -5.595582297472557,
-      "change30d": -7.173428954805409
+      "change24h": -4.558470332417753,
+      "change30d": -7.938055938930674
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 604002817393.9908,
+      "value": 628483222883.8971,
       "format": "usd-compact",
-      "change24h": -7.278536561267071,
-      "change30d": -7.264731443885581
+      "change24h": -4.982476610655314,
+      "change30d": -8.26865497084628
     },
     {
       "id": "dxy",
       "label": "DXY (US Dollar Index)",
-      "value": 106.147,
+      "value": 106.459,
       "format": "index",
-      "change24h": 0.022615267189959678,
-      "change30d": 2.232516926870154
+      "change24h": 0.3166137406594221,
+      "change30d": 2.533011008485115
     },
     {
       "id": "us500",
@@ -102,10 +102,10 @@
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3630.59,
+      "value": 3589.59,
       "format": "usd",
-      "change24h": -0.1648799175930293,
-      "change30d": 1.804135997195938
+      "change24h": -1.2313102241397338,
+      "change30d": 0.6544689800210346
     }
   ],
   "indicators": [
@@ -181,6 +181,13 @@
       "category": "Fed",
       "importance": "medium",
       "note": "Fed releases minutes from the December 9, 2026 FOMC meeting at 2:00 PM ET on December 30; markets will parse committee views on the revised dot plot (which pared 2027 rate cut expectations), inflation trajectory, and conditions for pausing the hiking cycle; date confirmed by one source — verify against federalreserve.gov calendar."
+    },
+    {
+      "date": "2027-01-04",
+      "title": "ISM Manufacturing PMI (December 2026)",
+      "category": "PMI",
+      "importance": "high",
+      "note": "ISM releases the December 2026 Manufacturing PMI on January 4, 2027; November printed 55.4, an 11th straight expansion month; date carried from the prior ISM release schedule note."
     }
   ],
   "sources": {
@@ -198,5 +205,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-27T23:16:40Z"
+  "cachedAtISO": "2026-12-28T17:16:40Z"
 }
