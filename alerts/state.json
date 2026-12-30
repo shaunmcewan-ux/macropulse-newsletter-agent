@@ -1,30 +1,6 @@
 {
   "lastRunISO": "2026-12-29T07:08:20Z",
   "priceAlerts": {
-    "btc": {
-      "pct": 3.6,
-      "dir": "up",
-      "ISO": "2026-12-17T15:09:31Z",
-      "value": 44796
-    },
-    "us500": {
-      "pct": 2.91,
-      "dir": "down",
-      "ISO": "2026-12-11T15:04:41Z",
-      "value": 7047
-    },
-    "oil": {
-      "pct": 5.0,
-      "dir": "down",
-      "ISO": "2026-12-11T15:04:41Z",
-      "value": 78
-    },
-    "gold": {
-      "pct": 1.8,
-      "dir": "down",
-      "ISO": "2026-12-16T15:10:07Z",
-      "value": 3637
-    },
     "btcd": {
       "pct": 5.52,
       "dir": "up",
@@ -50,29 +26,6 @@
       "value": 607277252697
     }
   },
-  "releases": {
-    "ppi-nov-2026-core-0.4pct-dec15": "2026-12-15T15:04:38Z"
-  },
-  "news": {
-    "fomc-unanimous-12-0-rate-4.6pct-end2027-dec10": "2026-12-10T20:05:05Z",
-    "btc-6.5pct-47170-cpi-fed-reaction-528m-liq-dec10": "2026-12-10T20:05:05Z",
-    "sp500-2.1pct-cpi-reaction-dec10": "2026-12-10T20:05:05Z",
-    "wall-street-sp500-2.9pct-dec11-2026-post-fomc": "2026-12-11T15:04:41Z",
-    "oil-down-5pct-dec11-2026-post-fomc": "2026-12-11T15:04:41Z",
-    "btc-recovery-5pct-48131-dec12-2026-sat": "2026-12-12T15:06:51Z",
-    "btc-etf-571m-weekly-inflow-6wk-streak-ends-dec13-2026": "2026-12-13T15:04:22Z",
-    "btc-6.37pct-down-44300-extreme-fear-5-dec15-2026": "2026-12-15T07:04:32Z",
-    "sp500-1.15pct-oracle-earnings-tech-selloff-dec14-2026": "2026-12-15T07:04:32Z",
-    "btc-333m-liquidations-usd-strength-post-fomc-dec15-2026": "2026-12-15T07:04:32Z",
-    "btc-ppi-bounce-43655-45800-dec15-2026": "2026-12-15T15:04:38Z",
-    "dxy-21month-high-105.9-dec15-2026": "2026-12-15T15:04:38Z",
-    "btc-below-44k-after-ppi-bounce-575m-liq-dec15-2026": "2026-12-15T20:05:09Z",
-    "btc-etf-527m-outflows-3sessions-dec15-2026": "2026-12-15T20:05:09Z",
-    "occ-genius-act-stablecoin-licensing-dec15-2026": "2026-12-15T20:05:09Z",
-    "btc-etf-4th-consecutive-outflow-251m-dec16": "2026-12-16T15:10:07Z",
-    "ecb-dec17-2026-25bp-hike-expected-lagarde-last": "2026-12-17T07:09:36Z",
-    "btc-etf-5th-day-outflows-1bn-cumulative-dec17-2026": "2026-12-17T07:09:36Z",
-    "btc-fear-greed-8-extreme-fear-dec17-2026": "2026-12-17T07:09:36Z",
-    "ecb-dec17-2026-25bp-confirmed-2.75pct": "2026-12-17T15:09:31Z"
-  }
+  "releases": {},
+  "news": {}
 }
