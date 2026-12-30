@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:27:51.896Z",
+  "generatedAt": "2026-12-30T00:57:42.275Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY extended to a fresh 21-month high of 106.57 on December 16 as ECB, BoE, and BoJ rate decisions on December 17-18 add simultaneous central bank tightening pressure; total crypto market cap declined further to ~$1.69T (from $1.82T on Dec 14) while stablecoin dominance rose to ~16.5%, confirming sustained risk-off positioning with real yields holding at 2.79% — no catalyst yet for rotation.",
@@ -14,82 +14,82 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 47960,
+      "value": 48126,
       "format": "usd",
-      "change24h": -1.47647,
-      "change30d": -18.8923
+      "change24h": -1.63076,
+      "change30d": -19.0828
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1537.42,
+      "value": 1541.07,
       "format": "usd",
-      "change24h": -0.4006,
-      "change30d": -6.1432
+      "change24h": -1.82317,
+      "change30d": -6.2116
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03203196,
+      "value": 0.03204654,
       "format": "ratio",
-      "change24h": 0.7264158173393142,
-      "change30d": 13.722538087465654
+      "change24h": -0.11870488084130067,
+      "change30d": 14.731874158112234
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 54.15120975364233,
+      "value": 54.2507295968792,
       "format": "percent",
-      "change24h": 2.0116277555122686,
-      "change30d": -5.551257444503446
+      "change24h": 2.664058808392422,
+      "change30d": -5.828090537550404
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1782133466558.6416,
+      "value": 1781849416084.1963,
       "format": "usd-compact",
-      "change24h": -3.3735445960730712,
-      "change30d": -14.224906663938636
+      "change24h": -4.182650538302491,
+      "change30d": -14.754877132734233
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 817086634992.6144,
+      "value": 815183107540.788,
       "format": "usd-compact",
-      "change24h": -5.573384440945019,
-      "change30d": -7.371261482346046
+      "change24h": -7.054637963938953,
+      "change30d": -7.548529836972974
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 629016160029.4486,
+      "value": 627047598587.4688,
       "format": "usd-compact",
-      "change24h": -7.040607486607511,
-      "change30d": -7.678036162541632
+      "change24h": -8.526003069799476,
+      "change30d": -7.749095782914491
     },
     {
       "id": "dxy",
       "label": "DXY (US Dollar Index)",
-      "value": 106.415,
+      "value": 106.735,
       "format": "index",
-      "change24h": -0.004698364968986518,
-      "change30d": 2.4906336380009564
+      "change24h": -0.03558952169555665,
+      "change30d": 2.595280434469172
     },
     {
       "id": "us500",
       "label": "S&P 500",
-      "value": 7430.93,
+      "value": 7418.97,
       "format": "index",
-      "change24h": 0.7113969890654487,
-      "change30d": 3.191739028397092
+      "change24h": -0.1609488987246554,
+      "change30d": 1.664681965991053
     },
     {
       "id": "ftse",
       "label": "FTSE 100",
-      "value": 10931.9,
+      "value": 10945.46,
       "format": "index",
-      "change24h": -0.05567750564774831,
-      "change30d": 3.0420881577806327
+      "change24h": 0.06829408328220583,
+      "change30d": 3.1699022354267377
     },
     {
       "id": "oil",
@@ -102,10 +102,10 @@
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3561.622,
+      "value": 3549.41,
       "format": "usd",
-      "change24h": -0.8871017114234078,
-      "change30d": -0.12977216964599106
+      "change24h": 0.18798955613576612,
+      "change30d": -2.8490488572601653
     }
   ],
   "indicators": [
@@ -176,13 +176,6 @@
   ],
   "upcoming": [
     {
-      "date": "2026-12-30",
-      "title": "FOMC Meeting Minutes (December 9 Meeting)",
-      "category": "Fed",
-      "importance": "medium",
-      "note": "Fed releases minutes from the December 9, 2026 FOMC meeting at 2:00 PM ET on December 30; markets will parse committee views on the revised dot plot (which pared 2027 rate cut expectations), inflation trajectory, and conditions for pausing the hiking cycle; date confirmed by one source — verify against federalreserve.gov calendar."
-    },
-    {
       "date": "2027-01-04",
       "title": "ISM Manufacturing PMI (December 2026)",
       "category": "PMI",
@@ -205,5 +198,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-29T15:27:51Z"
+  "cachedAtISO": "2026-12-30T00:57:42Z"
 }
