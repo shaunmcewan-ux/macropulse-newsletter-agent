@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:56:39.460Z",
+  "generatedAt": "2027-01-01T15:24:54.173Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY extended to a fresh 21-month high of 106.57 on December 16 as ECB, BoE, and BoJ rate decisions on December 17-18 add simultaneous central bank tightening pressure; total crypto market cap declined further to ~$1.69T (from $1.82T on Dec 14) while stablecoin dominance rose to ~16.5%, confirming sustained risk-off positioning with real yields holding at 2.79% — no catalyst yet for rotation.",
@@ -14,58 +14,58 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 49202,
+      "value": 49050,
       "format": "usd",
-      "change24h": -3.38412,
-      "change30d": -17.5256
+      "change24h": -2.66967,
+      "change30d": -18.2304
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1593.45,
+      "value": 1615.6,
       "format": "usd",
-      "change24h": -2.14688,
-      "change30d": -3.8649
+      "change24h": -0.74903,
+      "change30d": -4.3122
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03241154,
+      "value": 0.03294838,
       "format": "ratio",
-      "change24h": 0.9760918990276954,
-      "change30d": 15.523129444130474
+      "change24h": 2.0673822886902795,
+      "change30d": 17.12894335054073
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 54.42180898647288,
+      "value": 54.15387397915441,
       "format": "percent",
-      "change24h": 0.32776572572714713,
-      "change30d": -5.097179151878455
+      "change24h": 2.1464325105631454,
+      "change30d": -5.543673825602622
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1815736475577.3293,
+      "value": 1818356743475.5247,
       "format": "usd-compact",
-      "change24h": -3.754370187037125,
-      "change30d": -13.050363877242038
+      "change24h": -4.74968375431165,
+      "change30d": -12.90865452016625
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 827579839140.9203,
+      "value": 833646124122.333,
       "format": "usd-compact",
-      "change24h": -4.1295423338121955,
-      "change30d": -6.685872426267246
+      "change24h": -7.068595042543681,
+      "change30d": -5.975374987851239
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 632985472349.23,
+      "value": 636538840917.9725,
       "format": "usd-compact",
-      "change24h": -4.713847362751542,
-      "change30d": -7.516619858877754
+      "change24h": -8.886021459633987,
+      "change30d": -7.0217415379004775
     },
     {
       "id": "dxy",
@@ -73,7 +73,7 @@
       "value": 107.445,
       "format": "index",
       "change24h": 0.4337218758471118,
-      "change30d": 2.9215958618707765
+      "change30d": 2.5825854496849328
     },
     {
       "id": "us500",
@@ -128,10 +128,10 @@
     {
       "tier": 1,
       "name": "DXY (US Dollar Index)",
-      "value": "106.13",
+      "value": "106.40",
       "trend": "up",
       "status": "headwind",
-      "note": "ICE DXY closed ~106.13 on December 24, 2026 (-0.21% on the day per Kitco; Dec 26 close not published), just below the 21-month high of ~106.6 set December 16; 4-week trend UP (~103.5 mid-Nov -> ~106.13 = +2.5%); well above the 100 headwind threshold; status headwind."
+      "note": "ICE DXY closed ~106.40 on December 28, 2026 per Eulerpool (Dec 31 close not confirmed), up ~8.2% YTD; 4-week trend UP (~103.5 mid-Nov -> ~106.4 = +2.8%); well above the 100 headwind threshold; status headwind."
     },
     {
       "tier": 1,
@@ -147,7 +147,7 @@
       "value": "+0.19%",
       "trend": "down",
       "status": "neutral",
-      "note": "December 16, 2026 close: spread +0.19pp (+19bps); Dec 15 reading: 10Y ~4.84%, 2Y ~4.67% = +17bps; 4-week comparison: Nov 15 ~+30bps -> Dec 16 ~+19bps = DOWN (flattened ~11bps in 4 weeks; flattest levels since late 2024); spread remains positive and well above the -50bps headwind threshold; status neutral (positive but aggressively flattening — not steepening)."
+      "note": "Late-December 2026 reading: 10Y ~5.05% minus 2Y ~4.87% = +19bps (intraday ~Dec 29); 4-week comparison Nov 15 ~+30bps -> ~+19bps = DOWN (flatter by ~11bps); spread positive and well above the -50bps headwind threshold; status neutral (positive but flattening, not steepening)."
     },
     {
       "tier": 1,
@@ -194,8 +194,8 @@
     "crypto": "CoinGecko",
     "tradfi": "FRED + Stooq",
     "marketsEndpoint": "markets",
-    "indicators": "2026-12-27",
-    "calendar": "2026-12-31"
+    "indicators": "2027-01-01",
+    "calendar": "2027-01-01"
   },
   "degraded": {
     "markets": false,
@@ -205,5 +205,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2027-01-01T00:56:39Z"
+  "cachedAtISO": "2027-01-01T15:24:54Z"
 }
