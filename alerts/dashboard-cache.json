@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:54:43.149Z",
+  "generatedAt": "2027-01-01T00:56:39.460Z",
   "dial": {
     "state": "Risk Off",
     "summary": "DXY extended to a fresh 21-month high of 106.57 on December 16 as ECB, BoE, and BoJ rate decisions on December 17-18 add simultaneous central bank tightening pressure; total crypto market cap declined further to ~$1.69T (from $1.82T on Dec 14) while stablecoin dominance rose to ~16.5%, confirming sustained risk-off positioning with real yields holding at 2.79% — no catalyst yet for rotation.",
@@ -14,66 +14,66 @@
     {
       "id": "btc",
       "label": "BTC / USD",
-      "value": 50608,
+      "value": 49202,
       "format": "usd",
-      "change24h": 3.04347,
-      "change30d": -16.7607
+      "change24h": -3.38412,
+      "change30d": -17.5256
     },
     {
       "id": "eth",
       "label": "ETH / USD",
-      "value": 1630.24,
+      "value": 1593.45,
       "format": "usd",
-      "change24h": 2.6363,
-      "change30d": -4.4553
+      "change24h": -2.14688,
+      "change30d": -3.8649
     },
     {
       "id": "ethbtc",
       "label": "ETH / BTC",
-      "value": 0.03202552,
+      "value": 0.03241154,
       "format": "ratio",
-      "change24h": -1.5789670734231014,
-      "change30d": 16.87742109308331
+      "change24h": 0.9760918990276954,
+      "change30d": 15.523129444130474
     },
     {
       "id": "btcd",
       "label": "BTC Dominance",
-      "value": 54.81893498507906,
+      "value": 54.42180898647288,
       "format": "percent",
-      "change24h": 3.486512291559829,
-      "change30d": -4.371647175741685
+      "change24h": 0.32776572572714713,
+      "change30d": -5.097179151878455
     },
     {
       "id": "total",
       "label": "TOTAL Market Cap",
-      "value": 1844480528534.2842,
+      "value": 1815736475577.3293,
       "format": "usd-compact",
-      "change24h": -0.227452144581577,
-      "change30d": -11.125836681707005
+      "change24h": -3.754370187037125,
+      "change30d": -13.050363877242038
     },
     {
       "id": "total2",
       "label": "TOTAL2 (ex-BTC)",
-      "value": 833355946784.6323,
+      "value": 827579839140.9203,
       "format": "usd-compact",
-      "change24h": -4.206618706351615,
-      "change30d": -5.55707078266771
+      "change24h": -4.1295423338121955,
+      "change30d": -6.685872426267246
     },
     {
       "id": "total3",
       "label": "TOTAL3 (ex-BTC, ex-ETH)",
-      "value": 635295527370.9994,
+      "value": 632985472349.23,
       "format": "usd-compact",
-      "change24h": -6.240257727350246,
-      "change30d": -6.689054794049113
+      "change24h": -4.713847362751542,
+      "change30d": -7.516619858877754
     },
     {
       "id": "dxy",
       "label": "DXY (US Dollar Index)",
-      "value": 107.195,
+      "value": 107.445,
       "format": "index",
-      "change24h": 0.20003552032603794,
-      "change30d": 2.6821207912256306
+      "change24h": 0.4337218758471118,
+      "change30d": 2.9215958618707765
     },
     {
       "id": "us500",
@@ -86,10 +86,10 @@
     {
       "id": "ftse",
       "label": "FTSE 100",
-      "value": 10954.14,
+      "value": 10960.28,
       "format": "index",
-      "change24h": 0.05023454967922957,
-      "change30d": 2.4296097644448302
+      "change24h": 0.10631457423023534,
+      "change30d": 2.487023473230168
     },
     {
       "id": "oil",
@@ -102,10 +102,10 @@
     {
       "id": "gold",
       "label": "Gold",
-      "value": 3575.545,
+      "value": 3577.313,
       "format": "usd",
-      "change24h": 1.4231973249915253,
-      "change30d": -1.4317101679402766
+      "change24h": 1.4733480608571312,
+      "change30d": -1.3829710983933727
     }
   ],
   "indicators": [
@@ -181,6 +181,13 @@
       "category": "PMI",
       "importance": "high",
       "note": "ISM releases the December 2026 Manufacturing PMI on January 4, 2027; November printed 55.4, an 11th straight expansion month; date carried from the prior ISM release schedule note."
+    },
+    {
+      "date": "2027-01-08",
+      "title": "US Employment Situation (December 2026 NFP)",
+      "category": "Labor",
+      "importance": "high",
+      "note": "BLS releases the December 2026 jobs report on Friday, January 8, 2027 at 8:30 AM ET per the BLS release schedule; payrolls and unemployment are the key read for the Fed's 2027 path."
     }
   ],
   "sources": {
@@ -198,5 +205,5 @@
     "tv": false,
     "thirtyDay": false
   },
-  "cachedAtISO": "2026-12-31T14:54:43Z"
+  "cachedAtISO": "2027-01-01T00:56:39Z"
 }
